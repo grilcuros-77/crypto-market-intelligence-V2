@@ -1,24 +1,24 @@
 {
   "schema_version": 5,
-  "generated_at_utc": "2026-11-29T07:22:47+00:00",
+  "generated_at_utc": "2026-11-30T07:45:17+00:00",
   "source": "CoinGecko Demo API, aggregated market data",
   "markets": [
     {
       "symbol": "BTC",
-      "price_usd": 59466.0,
-      "price_eur": 54307.0,
-      "change_since_last_observation_pct": -0.677564390085228,
+      "price_usd": 59606.0,
+      "price_eur": 54608.0,
+      "change_since_last_observation_pct": 0.4627422545386839,
       "change_label": "Since last completed daily observation (not 24h change)",
-      "rsi_14": 26.863428389064467,
-      "sma_50": 74268.56853462016,
-      "sma_200": 71819.36183969735,
+      "rsi_14": 25.939712985521552,
+      "sma_50": 73803.91161908707,
+      "sma_200": 71713.60836239789,
       "macd": {
-        "line": -4431.24700154773,
-        "signal": -4457.685504542377,
-        "histogram": 26.438502994647024,
-        "previous_histogram": -85.04992659260279
+        "line": -4331.316029861999,
+        "signal": -4432.411609632647,
+        "histogram": 101.09557977064833,
+        "previous_histogram": 26.43850300518261
       },
-      "volatility_30d_annualized_pct": 46.57651662182399,
+      "volatility_30d_annualized_pct": 45.080853861197355,
       "risk": {
         "score": 60,
         "level": "High",
@@ -30,17 +30,10 @@
           "30-day annualized volatility \u226540% (+5)"
         ]
       },
-      "volume_last_observation_usd": 29338314562.26088,
-      "volume_previous_20_average_usd": 33641057518.21945,
-      "last_completed_observation_date_utc": "2026-11-28",
+      "volume_last_observation_usd": 15250630093.884163,
+      "volume_previous_20_average_usd": 34560636564.9354,
+      "last_completed_observation_date_utc": "2026-11-29",
       "history": [
-        {
-          "date": "2026-01-04",
-          "price_usd": 90614.40684382,
-          "sma_50": null,
-          "sma_200": null,
-          "rsi_14": null
-        },
         {
           "date": "2026-01-05",
           "price_usd": 91879.5772257,
@@ -137,791 +130,791 @@
           "price_usd": 94802.88170432,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 63.688
+          "rsi_14": null
         },
         {
           "date": "2026-01-19",
           "price_usd": 93344.21948491,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 57.758
+          "rsi_14": 54.727
         },
         {
           "date": "2026-01-20",
           "price_usd": 92566.01277952,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 54.825
+          "rsi_14": 51.918
         },
         {
           "date": "2026-01-21",
           "price_usd": 88416.88686187,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 42.448
+          "rsi_14": 40.102
         },
         {
           "date": "2026-01-22",
           "price_usd": 89453.9047372,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 45.745
+          "rsi_14": 43.56
         },
         {
           "date": "2026-01-23",
           "price_usd": 89483.65163015,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 45.841
+          "rsi_14": 43.66
         },
         {
           "date": "2026-01-24",
           "price_usd": 89524.84864062,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 45.983
+          "rsi_14": 43.809
         },
         {
           "date": "2026-01-25",
           "price_usd": 89149.9597093,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 44.829
+          "rsi_14": 42.701
         },
         {
           "date": "2026-01-26",
           "price_usd": 86625.3312814,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 37.924
+          "rsi_14": 36.083
         },
         {
           "date": "2026-01-27",
           "price_usd": 88249.90141827,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 43.911
+          "rsi_14": 42.282
         },
         {
           "date": "2026-01-28",
           "price_usd": 89141.65035979,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 46.936
+          "rsi_14": 45.412
         },
         {
           "date": "2026-01-29",
           "price_usd": 89212.20824183,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 47.179
+          "rsi_14": 45.663
         },
         {
           "date": "2026-01-30",
           "price_usd": 84630.42066738,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 35.744
+          "rsi_14": 34.55
         },
         {
           "date": "2026-01-31",
           "price_usd": 84091.63017683,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 34.679
+          "rsi_14": 33.517
         },
         {
           "date": "2026-02-01",
           "price_usd": 78647.0273979,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 26.191
+          "rsi_14": 25.289
         },
         {
           "date": "2026-02-02",
           "price_usd": 76895.58665593,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 24.144
+          "rsi_14": 23.307
         },
         {
           "date": "2026-02-03",
           "price_usd": 78670.58922753,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 30.106
+          "rsi_14": 29.351
         },
         {
           "date": "2026-02-04",
           "price_usd": 75628.04173331,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 26.291
+          "rsi_14": 25.623
         },
         {
           "date": "2026-02-05",
           "price_usd": 73059.17986714,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 23.575
+          "rsi_14": 22.971
         },
         {
           "date": "2026-02-06",
           "price_usd": 62778.21756635,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 16.312
+          "rsi_14": 15.884
         },
         {
           "date": "2026-02-07",
           "price_usd": 70272.52223141,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 32.611
+          "rsi_14": 32.284
         },
         {
           "date": "2026-02-08",
           "price_usd": 69245.78200906,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 31.7
+          "rsi_14": 31.381
         },
         {
           "date": "2026-02-09",
           "price_usd": 70398.08503297,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 33.93
+          "rsi_14": 33.625
         },
         {
           "date": "2026-02-10",
           "price_usd": 70175.14749174,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 33.701
+          "rsi_14": 33.397
         },
         {
           "date": "2026-02-11",
           "price_usd": 68841.87237645,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 32.295
+          "rsi_14": 32.003
         },
         {
           "date": "2026-02-12",
           "price_usd": 67090.57933965,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 30.496
+          "rsi_14": 30.218
         },
         {
           "date": "2026-02-13",
           "price_usd": 66258.52954947,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 29.651
+          "rsi_14": 29.38
         },
         {
           "date": "2026-02-14",
           "price_usd": 68837.5811243,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 35.608
+          "rsi_14": 35.365
         },
         {
           "date": "2026-02-15",
           "price_usd": 69799.55096263,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 37.727
+          "rsi_14": 37.493
         },
         {
           "date": "2026-02-16",
           "price_usd": 68778.8429848,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 36.36
+          "rsi_14": 36.134
         },
         {
           "date": "2026-02-17",
           "price_usd": 68859.77618747,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 36.556
+          "rsi_14": 36.331
         },
         {
           "date": "2026-02-18",
           "price_usd": 67559.29573332,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 34.704
+          "rsi_14": 34.489
         },
         {
           "date": "2026-02-19",
           "price_usd": 66426.61953459,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 33.129
+          "rsi_14": 32.923
         },
         {
           "date": "2026-02-20",
           "price_usd": 66976.02936411,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 34.677
+          "rsi_14": 34.477
         },
         {
           "date": "2026-02-21",
           "price_usd": 68002.94011063,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 37.586
+          "rsi_14": 37.396
         },
         {
           "date": "2026-02-22",
           "price_usd": 68026.03124327,
-          "sma_50": 81774.64418238,
+          "sma_50": null,
           "sma_200": null,
-          "rsi_14": 37.653
+          "rsi_14": 37.464
         },
         {
           "date": "2026-02-23",
           "price_usd": 65192.1887012,
           "sma_50": 81266.19981953,
           "sma_200": null,
-          "rsi_14": 32.961
+          "rsi_14": 32.793
         },
         {
           "date": "2026-02-24",
           "price_usd": 64737.90196985,
           "sma_50": 80723.36631441,
           "sma_200": null,
-          "rsi_14": 32.267
+          "rsi_14": 32.102
         },
         {
           "date": "2026-02-25",
           "price_usd": 64073.54894567,
           "sma_50": 80127.23833385,
           "sma_200": null,
-          "rsi_14": 31.231
+          "rsi_14": 31.071
         },
         {
           "date": "2026-02-26",
           "price_usd": 67850.10521283,
           "sma_50": 79611.24779858,
           "sma_200": null,
-          "rsi_14": 42.526
+          "rsi_14": 42.397
         },
         {
           "date": "2026-02-27",
           "price_usd": 67496.8416395,
           "sma_50": 79135.46396849,
           "sma_200": null,
-          "rsi_14": 41.834
+          "rsi_14": 41.706
         },
         {
           "date": "2026-02-28",
           "price_usd": 65891.22197699,
           "sma_50": 78632.73508464,
           "sma_200": null,
-          "rsi_14": 38.747
+          "rsi_14": 38.628
         },
         {
           "date": "2026-03-01",
           "price_usd": 67017.07604772,
           "sma_50": 78162.04233296,
           "sma_200": null,
-          "rsi_14": 41.98
+          "rsi_14": 41.868
         },
         {
           "date": "2026-03-02",
           "price_usd": 65824.42166938,
           "sma_50": 77670.12480731,
           "sma_200": null,
-          "rsi_14": 39.596
+          "rsi_14": 39.49
         },
         {
           "date": "2026-03-03",
           "price_usd": 68815.93633884,
           "sma_50": 77229.31235206,
           "sma_200": null,
-          "rsi_14": 47.63
+          "rsi_14": 47.54
         },
         {
           "date": "2026-03-04",
           "price_usd": 68287.46303403,
           "sma_50": 76771.04906043,
           "sma_200": null,
-          "rsi_14": 46.454
+          "rsi_14": 46.367
         },
         {
           "date": "2026-03-05",
           "price_usd": 72752.30156666,
           "sma_50": 76317.51194532,
           "sma_200": null,
-          "rsi_14": 56.273
+          "rsi_14": 56.203
         },
         {
           "date": "2026-03-06",
           "price_usd": 70868.21819644,
           "sma_50": 75796.90109503,
           "sma_200": null,
-          "rsi_14": 51.944
+          "rsi_14": 51.879
         },
         {
           "date": "2026-03-07",
           "price_usd": 68142.88312388,
           "sma_50": 75247.89260077,
           "sma_200": null,
-          "rsi_14": 46.386
+          "rsi_14": 46.327
         },
         {
           "date": "2026-03-08",
           "price_usd": 67339.67440057,
           "sma_50": 74684.22236482,
           "sma_200": null,
-          "rsi_14": 44.862
+          "rsi_14": 44.805
         },
         {
           "date": "2026-03-09",
           "price_usd": 66042.75107903,
           "sma_50": 74109.01975231,
           "sma_200": null,
-          "rsi_14": 42.439
+          "rsi_14": 42.384
         },
         {
           "date": "2026-03-10",
           "price_usd": 68430.60926017,
           "sma_50": 73610.74754782,
           "sma_200": null,
-          "rsi_14": 48.008
+          "rsi_14": 47.96
         },
         {
           "date": "2026-03-11",
           "price_usd": 69849.20353051,
           "sma_50": 73156.41136284,
           "sma_200": null,
-          "rsi_14": 51.039
+          "rsi_14": 50.994
         },
         {
           "date": "2026-03-12",
           "price_usd": 70028.95987601,
           "sma_50": 72788.65282312,
           "sma_200": null,
-          "rsi_14": 51.426
+          "rsi_14": 51.381
         },
         {
           "date": "2026-03-13",
           "price_usd": 70417.19388568,
           "sma_50": 72407.91860609,
           "sma_200": null,
-          "rsi_14": 52.301
+          "rsi_14": 52.258
         },
         {
           "date": "2026-03-14",
           "price_usd": 70838.93230193,
           "sma_50": 72035.02421953,
           "sma_200": null,
-          "rsi_14": 53.287
+          "rsi_14": 53.244
         },
         {
           "date": "2026-03-15",
           "price_usd": 71149.28238854,
           "sma_50": 71667.51289448,
           "sma_200": null,
-          "rsi_14": 54.039
+          "rsi_14": 53.997
         },
         {
           "date": "2026-03-16",
           "price_usd": 72934.29407187,
           "sma_50": 71343.19958174,
           "sma_200": null,
-          "rsi_14": 58.208
+          "rsi_14": 58.17
         },
         {
           "date": "2026-03-17",
           "price_usd": 74679.3709081,
           "sma_50": 71104.28037427,
           "sma_200": null,
-          "rsi_14": 61.851
+          "rsi_14": 61.817
         },
         {
           "date": "2026-03-18",
           "price_usd": 74004.69080881,
           "sma_50": 70819.37616208,
           "sma_200": null,
-          "rsi_14": 59.684
+          "rsi_14": 59.652
         },
         {
           "date": "2026-03-19",
           "price_usd": 71220.0473026,
           "sma_50": 70460.94410094,
           "sma_200": null,
-          "rsi_14": 51.645
+          "rsi_14": 51.616
         },
         {
           "date": "2026-03-20",
           "price_usd": 69936.19932094,
           "sma_50": 70075.42392252,
           "sma_200": null,
-          "rsi_14": 48.407
+          "rsi_14": 48.38
         },
         {
           "date": "2026-03-21",
           "price_usd": 70526.28915958,
           "sma_50": 69793.34129236,
           "sma_200": null,
-          "rsi_14": 49.96
+          "rsi_14": 49.933
         },
         {
           "date": "2026-03-22",
           "price_usd": 68424.07687772,
           "sma_50": 69479.99022638,
           "sma_200": null,
-          "rsi_14": 44.789
+          "rsi_14": 44.764
         },
         {
           "date": "2026-03-23",
           "price_usd": 67933.42948138,
           "sma_50": 69265.71826805,
           "sma_200": null,
-          "rsi_14": 43.653
+          "rsi_14": 43.629
         },
         {
           "date": "2026-03-24",
           "price_usd": 70987.25185406,
           "sma_50": 69147.55157201,
           "sma_200": null,
-          "rsi_14": 51.839
+          "rsi_14": 51.819
         },
         {
           "date": "2026-03-25",
           "price_usd": 70528.86345596,
           "sma_50": 68984.71705658,
           "sma_200": null,
-          "rsi_14": 50.649
+          "rsi_14": 50.63
         },
         {
           "date": "2026-03-26",
           "price_usd": 71303.58545062,
           "sma_50": 68898.22793093,
           "sma_200": null,
-          "rsi_14": 52.628
+          "rsi_14": 52.609
         },
         {
           "date": "2026-03-27",
           "price_usd": 68727.21229012,
           "sma_50": 68811.58857939,
           "sma_200": null,
-          "rsi_14": 46.021
+          "rsi_14": 46.004
         },
         {
           "date": "2026-03-28",
           "price_usd": 66329.88185741,
           "sma_50": 68882.62186521,
           "sma_200": null,
-          "rsi_14": 40.878
+          "rsi_14": 40.863
         },
         {
           "date": "2026-03-29",
           "price_usd": 66388.84446013,
           "sma_50": 68804.94830978,
           "sma_200": null,
-          "rsi_14": 41.052
+          "rsi_14": 41.037
         },
         {
           "date": "2026-03-30",
           "price_usd": 65947.03192608,
           "sma_50": 68738.97330812,
           "sma_200": null,
-          "rsi_14": 40.097
+          "rsi_14": 40.083
         },
         {
           "date": "2026-03-31",
           "price_usd": 66691.27147787,
           "sma_50": 68664.83703702,
           "sma_200": null,
-          "rsi_14": 42.523
+          "rsi_14": 42.509
         },
         {
           "date": "2026-04-01",
           "price_usd": 68107.47456405,
           "sma_50": 68623.48357847,
           "sma_200": null,
-          "rsi_14": 46.926
+          "rsi_14": 46.914
         },
         {
           "date": "2026-04-02",
           "price_usd": 67959.87524726,
           "sma_50": 68605.84363588,
           "sma_200": null,
-          "rsi_14": 46.526
+          "rsi_14": 46.514
         },
         {
           "date": "2026-04-03",
           "price_usd": 66887.51063938,
           "sma_50": 68601.78226188,
           "sma_200": null,
-          "rsi_14": 43.617
+          "rsi_14": 43.605
         },
         {
           "date": "2026-04-04",
           "price_usd": 66822.55230312,
           "sma_50": 68613.06271695,
           "sma_200": null,
-          "rsi_14": 43.439
+          "rsi_14": 43.428
         },
         {
           "date": "2026-04-05",
           "price_usd": 67077.15005328,
           "sma_50": 68577.85409553,
           "sma_200": null,
-          "rsi_14": 44.393
+          "rsi_14": 44.381
         },
         {
           "date": "2026-04-06",
           "price_usd": 69002.03847938,
           "sma_50": 68561.90384587,
           "sma_200": null,
-          "rsi_14": 51.105
+          "rsi_14": 51.095
         },
         {
           "date": "2026-04-07",
           "price_usd": 68672.24657456,
           "sma_50": 68559.77191766,
           "sma_200": null,
-          "rsi_14": 49.992
+          "rsi_14": 49.982
         },
         {
           "date": "2026-04-08",
           "price_usd": 71661.76372428,
           "sma_50": 68615.8116684,
           "sma_200": null,
-          "rsi_14": 58.762
+          "rsi_14": 58.754
         },
         {
           "date": "2026-04-09",
           "price_usd": 70644.79416157,
           "sma_50": 68677.52163696,
           "sma_200": null,
-          "rsi_14": 55.215
+          "rsi_14": 55.207
         },
         {
           "date": "2026-04-10",
           "price_usd": 71367.80291659,
           "sma_50": 68776.3453046,
           "sma_200": null,
-          "rsi_14": 57.193
+          "rsi_14": 57.186
         },
         {
           "date": "2026-04-11",
           "price_usd": 72920.25491187,
           "sma_50": 68895.22981556,
           "sma_200": null,
-          "rsi_14": 61.161
+          "rsi_14": 61.155
         },
         {
           "date": "2026-04-12",
           "price_usd": 73021.85968305,
           "sma_50": 68995.60820701,
           "sma_200": null,
-          "rsi_14": 61.413
+          "rsi_14": 61.407
         },
         {
           "date": "2026-04-13",
           "price_usd": 70660.6396118,
           "sma_50": 69048.30037438,
           "sma_200": null,
-          "rsi_14": 52.831
+          "rsi_14": 52.826
         },
         {
           "date": "2026-04-14",
           "price_usd": 74481.6414286,
           "sma_50": 69234.08942893,
           "sma_200": null,
-          "rsi_14": 62.069
+          "rsi_14": 62.064
         },
         {
           "date": "2026-04-15",
           "price_usd": 74297.347595,
           "sma_50": 69425.27834143,
           "sma_200": null,
-          "rsi_14": 61.444
+          "rsi_14": 61.439
         },
         {
           "date": "2026-04-16",
           "price_usd": 74826.31308826,
           "sma_50": 69640.33362428,
           "sma_200": null,
-          "rsi_14": 62.607
+          "rsi_14": 62.603
         },
         {
           "date": "2026-04-17",
           "price_usd": 75111.95674548,
           "sma_50": 69785.57065493,
           "sma_200": null,
-          "rsi_14": 63.253
+          "rsi_14": 63.248
         },
         {
           "date": "2026-04-18",
           "price_usd": 77125.73357198,
           "sma_50": 69978.14849358,
           "sma_200": null,
-          "rsi_14": 67.508
+          "rsi_14": 67.505
         },
         {
           "date": "2026-04-19",
           "price_usd": 75716.15083727,
           "sma_50": 70174.64707079,
           "sma_200": null,
-          "rsi_14": 62.088
+          "rsi_14": 62.085
         },
         {
           "date": "2026-04-20",
           "price_usd": 73841.02173809,
           "sma_50": 70311.1259846,
           "sma_200": null,
-          "rsi_14": 55.683
+          "rsi_14": 55.68
         },
         {
           "date": "2026-04-21",
           "price_usd": 75858.03546791,
           "sma_50": 70511.79826057,
           "sma_200": null,
-          "rsi_14": 60.414
+          "rsi_14": 60.411
         },
         {
           "date": "2026-04-22",
           "price_usd": 76326.19170243,
           "sma_50": 70662.00336784,
           "sma_200": null,
-          "rsi_14": 61.442
+          "rsi_14": 61.44
         },
         {
           "date": "2026-04-23",
           "price_usd": 78238.81675009,
           "sma_50": 70861.03044216,
           "sma_200": null,
-          "rsi_14": 65.399
+          "rsi_14": 65.396
         },
         {
           "date": "2026-04-24",
           "price_usd": 78275.32582746,
           "sma_50": 70971.49092738,
           "sma_200": null,
-          "rsi_14": 65.472
+          "rsi_14": 65.469
         },
         {
           "date": "2026-04-25",
           "price_usd": 77447.61757992,
           "sma_50": 71103.07891504,
           "sma_200": null,
-          "rsi_14": 62.271
+          "rsi_14": 62.269
         },
         {
           "date": "2026-04-26",
           "price_usd": 77634.51592193,
           "sma_50": 71292.91157101,
           "sma_200": null,
-          "rsi_14": 62.715
+          "rsi_14": 62.712
         },
         {
           "date": "2026-04-27",
           "price_usd": 78637.7435615,
           "sma_50": 71518.87295422,
           "sma_200": null,
-          "rsi_14": 65.085
+          "rsi_14": 65.083
         },
         {
           "date": "2026-04-28",
           "price_usd": 77366.78442217,
           "sma_50": 71745.35362109,
           "sma_200": null,
-          "rsi_14": 59.89
+          "rsi_14": 59.888
         },
         {
           "date": "2026-04-29",
           "price_usd": 76331.8644347,
           "sma_50": 71903.37872458,
           "sma_200": null,
-          "rsi_14": 55.972
+          "rsi_14": 55.97
         },
         {
           "date": "2026-04-30",
           "price_usd": 75784.95743625,
           "sma_50": 72022.09380269,
           "sma_200": null,
-          "rsi_14": 53.963
+          "rsi_14": 53.961
         },
         {
           "date": "2026-05-01",
           "price_usd": 76296.79648443,
           "sma_50": 72147.45053486,
           "sma_200": null,
-          "rsi_14": 55.57
+          "rsi_14": 55.569
         },
         {
           "date": "2026-05-02",
           "price_usd": 78207.7642549,
           "sma_50": 72303.26194225,
           "sma_200": null,
-          "rsi_14": 61.039
+          "rsi_14": 61.038
         },
         {
           "date": "2026-05-03",
           "price_usd": 78677.42463272,
           "sma_50": 72460.03178886,
           "sma_200": null,
-          "rsi_14": 62.269
+          "rsi_14": 62.267
         },
         {
           "date": "2026-05-04",
           "price_usd": 78512.09246456,
           "sma_50": 72607.28799038,
           "sma_200": null,
-          "rsi_14": 61.533
+          "rsi_14": 61.531
         },
         {
           "date": "2026-05-05",
           "price_usd": 79825.87511296,
           "sma_50": 72745.1196112,
           "sma_200": null,
-          "rsi_14": 65.066
+          "rsi_14": 65.065
         },
         {
           "date": "2026-05-06",
           "price_usd": 80913.96137493,
           "sma_50": 72869.81142054,
           "sma_200": null,
-          "rsi_14": 67.712
+          "rsi_14": 67.711
         },
         {
           "date": "2026-05-07",
           "price_usd": 81436.85936825,
           "sma_50": 73018.45479173,
           "sma_200": null,
-          "rsi_14": 68.93
+          "rsi_14": 68.929
         },
         {
           "date": "2026-05-08",
           "price_usd": 80024.90767231,
           "sma_50": 73194.55199912,
           "sma_200": null,
-          "rsi_14": 62.117
+          "rsi_14": 62.116
         },
         {
           "date": "2026-05-09",
           "price_usd": 80197.2669977,
           "sma_50": 73399.77335266,
           "sma_200": null,
-          "rsi_14": 62.603
+          "rsi_14": 62.602
         },
         {
           "date": "2026-05-10",
           "price_usd": 80677.64981724,
           "sma_50": 73602.80056581,
           "sma_200": null,
-          "rsi_14": 63.989
+          "rsi_14": 63.988
         },
         {
           "date": "2026-05-11",
@@ -935,14 +928,14 @@
           "price_usd": 81627.56604995,
           "sma_50": 74148.56918212,
           "sma_200": null,
-          "rsi_14": 65.537
+          "rsi_14": 65.536
         },
         {
           "date": "2026-05-13",
           "price_usd": 80482.14377829,
           "sma_50": 74338.4670206,
           "sma_200": null,
-          "rsi_14": 59.78
+          "rsi_14": 59.779
         },
         {
           "date": "2026-05-14",
@@ -963,21 +956,21 @@
           "price_usd": 79068.66840414,
           "sma_50": 74915.60632556,
           "sma_200": null,
-          "rsi_14": 52.207
+          "rsi_14": 52.206
         },
         {
           "date": "2026-05-17",
           "price_usd": 78132.75351269,
           "sma_50": 75151.66375867,
           "sma_200": null,
-          "rsi_14": 48.941
+          "rsi_14": 48.94
         },
         {
           "date": "2026-05-18",
           "price_usd": 77428.51866052,
           "sma_50": 75372.45724268,
           "sma_200": null,
-          "rsi_14": 46.58
+          "rsi_14": 46.579
         },
         {
           "date": "2026-05-19",
@@ -998,7 +991,7 @@
           "price_usd": 77470.39614899,
           "sma_50": 75981.31235178,
           "sma_200": null,
-          "rsi_14": 47.388
+          "rsi_14": 47.387
         },
         {
           "date": "2026-05-22",
@@ -1012,7 +1005,7 @@
           "price_usd": 75478.38285863,
           "sma_50": 76344.93995288,
           "sma_200": null,
-          "rsi_14": 40.324
+          "rsi_14": 40.323
         },
         {
           "date": "2026-05-24",
@@ -1040,7 +1033,7 @@
           "price_usd": 75851.10409562,
           "sma_50": 77045.50256083,
           "sma_200": null,
-          "rsi_14": 42.6
+          "rsi_14": 42.599
         },
         {
           "date": "2026-05-28",
@@ -1068,14 +1061,14 @@
           "price_usd": 73820.30385315,
           "sma_50": 77219.79719668,
           "sma_200": null,
-          "rsi_14": 36.989
+          "rsi_14": 36.988
         },
         {
           "date": "2026-06-01",
           "price_usd": 73598.66812382,
           "sma_50": 77231.3333655,
           "sma_200": null,
-          "rsi_14": 36.236
+          "rsi_14": 36.235
         },
         {
           "date": "2026-06-02",
@@ -1131,7 +1124,7 @@
           "price_usd": 63069.14779266,
           "sma_50": 75591.37463303,
           "sma_200": null,
-          "rsi_14": 25.783
+          "rsi_14": 25.782
         },
         {
           "date": "2026-06-10",
@@ -1152,7 +1145,7 @@
           "price_usd": 63555.66181108,
           "sma_50": 74717.02515634,
           "sma_200": null,
-          "rsi_14": 32.665
+          "rsi_14": 32.664
         },
         {
           "date": "2026-06-13",
@@ -1431,7 +1424,7 @@
           "date": "2026-07-22",
           "price_usd": 66520.98164576,
           "sma_50": 63096.31955146,
-          "sma_200": 72790.94763569,
+          "sma_200": null,
           "rsi_14": 61.588
         },
         {
@@ -2336,14 +2329,16 @@
           "sma_50": 74268.56853462,
           "sma_200": 71819.3618397,
           "rsi_14": 26.863
+        },
+        {
+          "date": "2026-11-29",
+          "price_usd": 59331.4483184,
+          "sma_50": 73803.91161909,
+          "sma_200": 71713.6083624,
+          "rsi_14": 25.94
         }
       ],
       "risk_history": [
-        {
-          "date": "2026-07-22",
-          "score": 40,
-          "level": "Moderate"
-        },
         {
           "date": "2026-07-23",
           "score": 40,
@@ -2988,41 +2983,46 @@
           "date": "2026-11-28",
           "score": 60,
           "level": "High"
+        },
+        {
+          "date": "2026-11-29",
+          "score": 60,
+          "level": "High"
         }
       ],
       "buying_opportunity": {
-        "score": 74,
-        "label": "Attractive",
+        "score": 68,
+        "label": "Potential Accumulation",
         "factors": [
           {
             "name": "Price vs SMA200",
             "points": 18,
             "max": 25,
-            "detail": "+17.2% below the 200-day average (negative means above)."
+            "detail": "+16.9% below the 200-day average (negative means above)."
           },
           {
             "name": "Selling exhaustion (RSI)",
             "points": 16,
             "max": 20,
-            "detail": "RSI 26.9; oversold can remain oversold."
+            "detail": "RSI 25.9; oversold can remain oversold."
           },
           {
             "name": "Recovery confirmation",
             "points": 18,
             "max": 25,
-            "detail": "MACD histogram +26.4385; improving: yes; above SMA50: no."
+            "detail": "MACD histogram +101.0956; improving: yes; above SMA50: no."
           },
           {
             "name": "Completed 7-day trend",
-            "points": 15,
+            "points": 9,
             "max": 20,
-            "detail": "+1.8% across seven completed daily intervals."
+            "detail": "-1.3% across seven completed daily intervals."
           },
           {
             "name": "Volatility",
             "points": 7,
             "max": 10,
-            "detail": "46.6% annualized 30-day volatility."
+            "detail": "45.1% annualized 30-day volatility."
           }
         ],
         "confirmation_cap_applied": false,
@@ -3034,29 +3034,29 @@
         "reasons": [
           "Price is not above both moving averages.",
           "MACD histogram is positive and improving.",
-          "RSI is 26.9; an oversold reading alone is not a buy signal.",
-          "Annualized 30-day volatility is 46.6%.",
-          "Latest completed daily volume is 0.87\u00d7 its previous 20-observation average."
+          "RSI is 25.9; an oversold reading alone is not a buy signal.",
+          "Annualized 30-day volatility is 45.1%.",
+          "Latest completed daily volume is 0.44\u00d7 its previous 20-observation average."
         ],
         "note": "Market-only indicator. It does not account for holdings, entry price, taxes or time horizon."
       }
     },
     {
       "symbol": "ETH",
-      "price_usd": 1648.89,
-      "price_eur": 1505.83,
-      "change_since_last_observation_pct": -0.7355952738205662,
+      "price_usd": 1662.54,
+      "price_eur": 1523.13,
+      "change_since_last_observation_pct": 0.9966226123671262,
       "change_label": "Since last completed daily observation (not 24h change)",
-      "rsi_14": 27.92878980285812,
-      "sma_50": 2151.5095196313355,
-      "sma_200": 2106.469992314041,
+      "rsi_14": 27.18456122867174,
+      "sma_50": 2134.7181065304408,
+      "sma_200": 2103.321926969869,
       "macd": {
-        "line": -149.77971427398302,
-        "signal": -154.27373460580998,
-        "histogram": 4.49402033182696,
-        "previous_histogram": 1.9972727905611691
+        "line": -146.43101248956737,
+        "signal": -152.70519018352408,
+        "histogram": 6.274177693956716,
+        "previous_histogram": 4.494020332212159
       },
-      "volatility_30d_annualized_pct": 64.975338348377,
+      "volatility_30d_annualized_pct": 63.76424579955688,
       "risk": {
         "score": 60,
         "level": "High",
@@ -3068,17 +3068,10 @@
           "30-day annualized volatility \u226540% (+5)"
         ]
       },
-      "volume_last_observation_usd": 11069760202.051262,
-      "volume_previous_20_average_usd": 12176773212.78931,
-      "last_completed_observation_date_utc": "2026-11-28",
+      "volume_last_observation_usd": 6918316044.148527,
+      "volume_previous_20_average_usd": 12519270647.858315,
+      "last_completed_observation_date_utc": "2026-11-29",
       "history": [
-        {
-          "date": "2026-01-04",
-          "price_usd": 3126.25449091,
-          "sma_50": null,
-          "sma_200": null,
-          "rsi_14": null
-        },
         {
           "date": "2026-01-05",
           "price_usd": 3153.10339574,
@@ -3175,686 +3168,686 @@
           "price_usd": 3307.0701204,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 61.928
+          "rsi_14": null
         },
         {
           "date": "2026-01-19",
           "price_usd": 3265.36371567,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 58.464
+          "rsi_14": 57.263
         },
         {
           "date": "2026-01-20",
           "price_usd": 3186.78073969,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 52.504
+          "rsi_14": 51.611
         },
         {
           "date": "2026-01-21",
           "price_usd": 2941.88325567,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 39.119
+          "rsi_14": 38.769
         },
         {
           "date": "2026-01-22",
           "price_usd": 2984.17496554,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 41.875
+          "rsi_14": 41.477
         },
         {
           "date": "2026-01-23",
           "price_usd": 2950.49370021,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 40.31
+          "rsi_14": 39.961
         },
         {
           "date": "2026-01-24",
           "price_usd": 2955.12255502,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 40.638
+          "rsi_14": 40.284
         },
         {
           "date": "2026-01-25",
           "price_usd": 2950.84430991,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 40.417
+          "rsi_14": 40.07
         },
         {
           "date": "2026-01-26",
           "price_usd": 2812.93540389,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 33.992
+          "rsi_14": 33.817
         },
         {
           "date": "2026-01-27",
           "price_usd": 2925.76383302,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 42.101
+          "rsi_14": 41.817
         },
         {
           "date": "2026-01-28",
           "price_usd": 3020.01573109,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 47.864
+          "rsi_14": 47.523
         },
         {
           "date": "2026-01-29",
           "price_usd": 3007.54979052,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 47.195
+          "rsi_14": 46.868
         },
         {
           "date": "2026-01-30",
           "price_usd": 2822.6338414,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 38.58
+          "rsi_14": 38.414
         },
         {
           "date": "2026-01-31",
           "price_usd": 2702.9166773,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 34.224
+          "rsi_14": 34.122
         },
         {
           "date": "2026-02-01",
           "price_usd": 2450.66354689,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 27.245
+          "rsi_14": 27.222
         },
         {
           "date": "2026-02-02",
           "price_usd": 2264.34538769,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 23.442
+          "rsi_14": 23.449
         },
         {
           "date": "2026-02-03",
           "price_usd": 2343.45854365,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 28.035
+          "rsi_14": 28.011
         },
         {
           "date": "2026-02-04",
           "price_usd": 2226.41311846,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 25.589
+          "rsi_14": 25.582
         },
         {
           "date": "2026-02-05",
           "price_usd": 2143.29339866,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 23.988
+          "rsi_14": 23.991
         },
         {
           "date": "2026-02-06",
           "price_usd": 1823.80533142,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 19.055
+          "rsi_14": 19.08
         },
         {
           "date": "2026-02-07",
           "price_usd": 2055.77437923,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 30.269
+          "rsi_14": 30.246
         },
         {
           "date": "2026-02-08",
           "price_usd": 2087.98662735,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 31.684
+          "rsi_14": 31.656
         },
         {
           "date": "2026-02-09",
           "price_usd": 2092.42745882,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 31.889
+          "rsi_14": 31.861
         },
         {
           "date": "2026-02-10",
           "price_usd": 2106.78564426,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 32.595
+          "rsi_14": 32.563
         },
         {
           "date": "2026-02-11",
           "price_usd": 2021.44159077,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 30.569
+          "rsi_14": 30.547
         },
         {
           "date": "2026-02-12",
           "price_usd": 1944.68190065,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 28.833
+          "rsi_14": 28.818
         },
         {
           "date": "2026-02-13",
           "price_usd": 1947.8399218,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 29.012
+          "rsi_14": 28.996
         },
         {
           "date": "2026-02-14",
           "price_usd": 2048.31878779,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 34.632
+          "rsi_14": 34.601
         },
         {
           "date": "2026-02-15",
           "price_usd": 2085.70559157,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 36.643
+          "rsi_14": 36.606
         },
         {
           "date": "2026-02-16",
           "price_usd": 1967.54992174,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 33.171
+          "rsi_14": 33.147
         },
         {
           "date": "2026-02-17",
           "price_usd": 1998.17598711,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 34.893
+          "rsi_14": 34.865
         },
         {
           "date": "2026-02-18",
           "price_usd": 1994.35271169,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 34.772
+          "rsi_14": 34.745
         },
         {
           "date": "2026-02-19",
           "price_usd": 1954.65311492,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 33.48
+          "rsi_14": 33.457
         },
         {
           "date": "2026-02-20",
           "price_usd": 1949.60683691,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 33.31
+          "rsi_14": 33.288
         },
         {
           "date": "2026-02-21",
           "price_usd": 1967.92838032,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 34.605
+          "rsi_14": 34.579
         },
         {
           "date": "2026-02-22",
           "price_usd": 1973.86609038,
-          "sma_50": 2640.55503423,
+          "sma_50": null,
           "sma_200": null,
-          "rsi_14": 35.045
+          "rsi_14": 35.018
         },
         {
           "date": "2026-02-23",
           "price_usd": 1873.2479062,
           "sma_50": 2615.49490254,
           "sma_200": null,
-          "rsi_14": 31.212
+          "rsi_14": 31.197
         },
         {
           "date": "2026-02-24",
           "price_usd": 1859.21991068,
           "sma_50": 2589.61723284,
           "sma_200": null,
-          "rsi_14": 30.708
+          "rsi_14": 30.695
         },
         {
           "date": "2026-02-25",
           "price_usd": 1852.08216189,
           "sma_50": 2562.11100969,
           "sma_200": null,
-          "rsi_14": 30.439
+          "rsi_14": 30.426
         },
         {
           "date": "2026-02-26",
           "price_usd": 2053.09773253,
           "sma_50": 2537.33470511,
           "sma_200": null,
-          "rsi_14": 45.059
+          "rsi_14": 45.024
         },
         {
           "date": "2026-02-27",
           "price_usd": 2027.50507591,
           "sma_50": 2514.55331957,
           "sma_200": null,
-          "rsi_14": 43.797
+          "rsi_14": 43.765
         },
         {
           "date": "2026-02-28",
           "price_usd": 1931.11885266,
           "sma_50": 2491.05451407,
           "sma_200": null,
-          "rsi_14": 39.329
+          "rsi_14": 39.307
         },
         {
           "date": "2026-03-01",
           "price_usd": 1966.72191636,
           "sma_50": 2468.680747,
           "sma_200": null,
-          "rsi_14": 41.695
+          "rsi_14": 41.67
         },
         {
           "date": "2026-03-02",
           "price_usd": 1939.79571939,
           "sma_50": 2445.75416733,
           "sma_200": null,
-          "rsi_14": 40.411
+          "rsi_14": 40.389
         },
         {
           "date": "2026-03-03",
           "price_usd": 2028.79901135,
           "sma_50": 2424.02028754,
           "sma_200": null,
-          "rsi_14": 46.296
+          "rsi_14": 46.269
         },
         {
           "date": "2026-03-04",
           "price_usd": 1982.95141328,
           "sma_50": 2401.8456211,
           "sma_200": null,
-          "rsi_14": 43.892
+          "rsi_14": 43.869
         },
         {
           "date": "2026-03-05",
           "price_usd": 2127.57917781,
           "sma_50": 2377.78711607,
           "sma_200": null,
-          "rsi_14": 52.307
+          "rsi_14": 52.279
         },
         {
           "date": "2026-03-06",
           "price_usd": 2073.35894718,
           "sma_50": 2352.21797338,
           "sma_200": null,
-          "rsi_14": 49.321
+          "rsi_14": 49.297
         },
         {
           "date": "2026-03-07",
           "price_usd": 1979.07813258,
           "sma_50": 2325.41507272,
           "sma_200": null,
-          "rsi_14": 44.557
+          "rsi_14": 44.539
         },
         {
           "date": "2026-03-08",
           "price_usd": 1971.24296986,
           "sma_50": 2298.96843678,
           "sma_200": null,
-          "rsi_14": 44.175
+          "rsi_14": 44.158
         },
         {
           "date": "2026-03-09",
           "price_usd": 1939.39175939,
           "sma_50": 2271.61486956,
           "sma_200": null,
-          "rsi_14": 42.577
+          "rsi_14": 42.562
         },
         {
           "date": "2026-03-10",
           "price_usd": 1992.98202691,
           "sma_50": 2246.16723579,
           "sma_200": null,
-          "rsi_14": 46.109
+          "rsi_14": 46.092
         },
         {
           "date": "2026-03-11",
           "price_usd": 2035.1741536,
           "sma_50": 2223.13510406,
           "sma_200": null,
-          "rsi_14": 48.779
+          "rsi_14": 48.762
         },
         {
           "date": "2026-03-12",
           "price_usd": 2051.93411412,
           "sma_50": 2205.33612123,
           "sma_200": null,
-          "rsi_14": 49.843
+          "rsi_14": 49.825
         },
         {
           "date": "2026-03-13",
           "price_usd": 2071.91973079,
           "sma_50": 2187.09101654,
           "sma_200": null,
-          "rsi_14": 51.145
+          "rsi_14": 51.127
         },
         {
           "date": "2026-03-14",
           "price_usd": 2090.07300643,
           "sma_50": 2169.88260266,
           "sma_200": null,
-          "rsi_14": 52.356
+          "rsi_14": 52.337
         },
         {
           "date": "2026-03-15",
           "price_usd": 2094.98030986,
           "sma_50": 2152.67975776,
           "sma_200": null,
-          "rsi_14": 52.697
+          "rsi_14": 52.678
         },
         {
           "date": "2026-03-16",
           "price_usd": 2182.07265761,
           "sma_50": 2137.30432471,
           "sma_200": null,
-          "rsi_14": 58.391
+          "rsi_14": 58.371
         },
         {
           "date": "2026-03-17",
           "price_usd": 2343.53108773,
           "sma_50": 2127.91623839,
           "sma_200": null,
-          "rsi_14": 66.453
+          "rsi_14": 66.433
         },
         {
           "date": "2026-03-18",
           "price_usd": 2320.95092675,
           "sma_50": 2115.81998027,
           "sma_200": null,
-          "rsi_14": 64.569
+          "rsi_14": 64.55
         },
         {
           "date": "2026-03-19",
           "price_usd": 2203.13494415,
           "sma_50": 2099.48236453,
           "sma_200": null,
-          "rsi_14": 55.695
+          "rsi_14": 55.683
         },
         {
           "date": "2026-03-20",
           "price_usd": 2139.51419529,
           "sma_50": 2082.12165262,
           "sma_200": null,
-          "rsi_14": 51.573
+          "rsi_14": 51.563
         },
         {
           "date": "2026-03-21",
           "price_usd": 2146.57881498,
           "sma_50": 2068.60055209,
           "sma_200": null,
-          "rsi_14": 51.998
+          "rsi_14": 51.988
         },
         {
           "date": "2026-03-22",
           "price_usd": 2066.15618685,
           "sma_50": 2055.86534229,
           "sma_200": null,
-          "rsi_14": 46.949
+          "rsi_14": 46.942
         },
         {
           "date": "2026-03-23",
           "price_usd": 2055.68183874,
           "sma_50": 2047.96570812,
           "sma_200": null,
-          "rsi_14": 46.318
+          "rsi_14": 46.311
         },
         {
           "date": "2026-03-24",
           "price_usd": 2152.47130239,
           "sma_50": 2045.72822642,
           "sma_200": null,
-          "rsi_14": 52.65
+          "rsi_14": 52.641
         },
         {
           "date": "2026-03-25",
           "price_usd": 2156.39387798,
           "sma_50": 2041.9869331,
           "sma_200": null,
-          "rsi_14": 52.892
+          "rsi_14": 52.884
         },
         {
           "date": "2026-03-26",
           "price_usd": 2168.56055255,
           "sma_50": 2040.82988178,
           "sma_200": null,
-          "rsi_14": 53.684
+          "rsi_14": 53.676
         },
         {
           "date": "2026-03-27",
           "price_usd": 2059.58910436,
           "sma_50": 2039.1557959,
           "sma_200": null,
-          "rsi_14": 46.191
+          "rsi_14": 46.186
         },
         {
           "date": "2026-03-28",
           "price_usd": 1991.54854779,
           "sma_50": 2042.51066023,
           "sma_200": null,
-          "rsi_14": 42.228
+          "rsi_14": 42.224
         },
         {
           "date": "2026-03-29",
           "price_usd": 1994.47452025,
           "sma_50": 2041.28466305,
           "sma_200": null,
-          "rsi_14": 42.456
+          "rsi_14": 42.452
         },
         {
           "date": "2026-03-30",
           "price_usd": 1982.81323521,
           "sma_50": 2039.1811952,
           "sma_200": null,
-          "rsi_14": 41.747
+          "rsi_14": 41.743
         },
         {
           "date": "2026-03-31",
           "price_usd": 2024.01464708,
           "sma_50": 2037.81293897,
           "sma_200": null,
-          "rsi_14": 45.228
+          "rsi_14": 45.224
         },
         {
           "date": "2026-04-01",
           "price_usd": 2095.41599343,
           "sma_50": 2037.58554595,
           "sma_200": null,
-          "rsi_14": 50.724
+          "rsi_14": 50.719
         },
         {
           "date": "2026-04-02",
           "price_usd": 2131.5392771,
           "sma_50": 2039.78749968,
           "sma_200": null,
-          "rsi_14": 53.278
+          "rsi_14": 53.273
         },
         {
           "date": "2026-04-03",
           "price_usd": 2052.33623023,
           "sma_50": 2041.94058627,
           "sma_200": null,
-          "rsi_14": 47.468
+          "rsi_14": 47.465
         },
         {
           "date": "2026-04-04",
           "price_usd": 2052.16368338,
           "sma_50": 2044.0270615,
           "sma_200": null,
-          "rsi_14": 47.456
+          "rsi_14": 47.453
         },
         {
           "date": "2026-04-05",
           "price_usd": 2052.06856362,
           "sma_50": 2044.10205702,
           "sma_200": null,
-          "rsi_14": 47.449
+          "rsi_14": 47.445
         },
         {
           "date": "2026-04-06",
           "price_usd": 2122.88740528,
           "sma_50": 2044.84569329,
           "sma_200": null,
-          "rsi_14": 53.152
+          "rsi_14": 53.148
         },
         {
           "date": "2026-04-07",
           "price_usd": 2100.80614027,
           "sma_50": 2047.51081766,
           "sma_200": null,
-          "rsi_14": 51.283
+          "rsi_14": 51.28
         },
         {
           "date": "2026-04-08",
           "price_usd": 2235.8222063,
           "sma_50": 2052.26374205,
           "sma_200": null,
-          "rsi_14": 60.441
+          "rsi_14": 60.437
         },
         {
           "date": "2026-04-09",
           "price_usd": 2179.79157008,
           "sma_50": 2055.97251921,
           "sma_200": null,
-          "rsi_14": 55.757
+          "rsi_14": 55.754
         },
         {
           "date": "2026-04-10",
           "price_usd": 2177.9725867,
           "sma_50": 2060.43890865,
           "sma_200": null,
-          "rsi_14": 55.606
+          "rsi_14": 55.603
         },
         {
           "date": "2026-04-11",
           "price_usd": 2244.74276661,
           "sma_50": 2066.34162724,
           "sma_200": null,
-          "rsi_14": 59.891
+          "rsi_14": 59.888
         },
         {
           "date": "2026-04-12",
           "price_usd": 2283.05711493,
           "sma_50": 2072.64420194,
           "sma_200": null,
-          "rsi_14": 62.148
+          "rsi_14": 62.145
         },
         {
           "date": "2026-04-13",
           "price_usd": 2189.22144388,
           "sma_50": 2076.95130901,
           "sma_200": null,
-          "rsi_14": 54.115
+          "rsi_14": 54.113
         },
         {
           "date": "2026-04-14",
           "price_usd": 2374.01620533,
           "sma_50": 2086.96667499,
           "sma_200": null,
-          "rsi_14": 63.988
+          "rsi_14": 63.985
         },
         {
           "date": "2026-04-15",
           "price_usd": 2326.44517747,
           "sma_50": 2096.31118033,
           "sma_200": null,
-          "rsi_14": 60.386
+          "rsi_14": 60.384
         },
         {
           "date": "2026-04-16",
           "price_usd": 2360.05916618,
           "sma_50": 2106.47072041,
           "sma_200": null,
-          "rsi_14": 62.013
+          "rsi_14": 62.011
         },
         {
           "date": "2026-04-17",
           "price_usd": 2348.98749239,
           "sma_50": 2112.38851561,
           "sma_200": null,
-          "rsi_14": 61.122
+          "rsi_14": 61.12
         },
         {
           "date": "2026-04-18",
           "price_usd": 2421.29057107,
           "sma_50": 2120.26422551,
           "sma_200": null,
-          "rsi_14": 64.689
+          "rsi_14": 64.687
         },
         {
           "date": "2026-04-19",
           "price_usd": 2351.46002445,
           "sma_50": 2128.67104895,
           "sma_200": null,
-          "rsi_14": 59.054
+          "rsi_14": 59.053
         },
         {
           "date": "2026-04-20",
           "price_usd": 2264.19419826,
           "sma_50": 2134.62049459,
           "sma_200": null,
-          "rsi_14": 52.858
+          "rsi_14": 52.857
         },
         {
           "date": "2026-04-21",
           "price_usd": 2314.63860713,
           "sma_50": 2142.11735234,
           "sma_200": null,
-          "rsi_14": 55.749
+          "rsi_14": 55.747
         },
         {
           "date": "2026-04-22",
           "price_usd": 2326.66401269,
           "sma_50": 2148.07465237,
           "sma_200": null,
-          "rsi_14": 56.434
+          "rsi_14": 56.433
         },
         {
           "date": "2026-04-23",
           "price_usd": 2375.71445336,
           "sma_50": 2155.92991317,
           "sma_200": null,
-          "rsi_14": 59.211
+          "rsi_14": 59.21
         },
         {
           "date": "2026-04-24",
           "price_usd": 2331.09530879,
           "sma_50": 2160.00023579,
           "sma_200": null,
-          "rsi_14": 55.731
+          "rsi_14": 55.73
         },
         {
           "date": "2026-04-25",
           "price_usd": 2315.2182636,
           "sma_50": 2164.83742212,
           "sma_200": null,
-          "rsi_14": 54.504
+          "rsi_14": 54.503
         },
         {
           "date": "2026-04-26",
@@ -3868,14 +3861,14 @@
           "price_usd": 2369.15402926,
           "sma_50": 2179.62540873,
           "sma_200": null,
-          "rsi_14": 58.113
+          "rsi_14": 58.112
         },
         {
           "date": "2026-04-28",
           "price_usd": 2303.88425013,
           "sma_50": 2186.91525854,
           "sma_200": null,
-          "rsi_14": 52.633
+          "rsi_14": 52.632
         },
         {
           "date": "2026-04-29",
@@ -3889,7 +3882,7 @@
           "price_usd": 2253.62004929,
           "sma_50": 2197.20849449,
           "sma_200": null,
-          "rsi_14": 48.624
+          "rsi_14": 48.623
         },
         {
           "date": "2026-05-01",
@@ -3903,35 +3896,35 @@
           "price_usd": 2295.58344088,
           "sma_50": 2205.78206865,
           "sma_200": null,
-          "rsi_14": 52.204
+          "rsi_14": 52.203
         },
         {
           "date": "2026-05-03",
           "price_usd": 2317.49785161,
           "sma_50": 2210.33056556,
           "sma_200": null,
-          "rsi_14": 54.016
+          "rsi_14": 54.015
         },
         {
           "date": "2026-05-04",
           "price_usd": 2321.89874069,
           "sma_50": 2214.86893417,
           "sma_200": null,
-          "rsi_14": 54.39
+          "rsi_14": 54.389
         },
         {
           "date": "2026-05-05",
           "price_usd": 2346.17130289,
           "sma_50": 2218.15090708,
           "sma_200": null,
-          "rsi_14": 56.492
+          "rsi_14": 56.491
         },
         {
           "date": "2026-05-06",
           "price_usd": 2360.64436629,
           "sma_50": 2218.49317265,
           "sma_200": null,
-          "rsi_14": 57.743
+          "rsi_14": 57.742
         },
         {
           "date": "2026-05-07",
@@ -3945,14 +3938,14 @@
           "price_usd": 2291.30259137,
           "sma_50": 2220.85778203,
           "sma_200": null,
-          "rsi_14": 49.859
+          "rsi_14": 49.858
         },
         {
           "date": "2026-05-09",
           "price_usd": 2307.47037298,
           "sma_50": 2224.21690558,
           "sma_200": null,
-          "rsi_14": 51.537
+          "rsi_14": 51.536
         },
         {
           "date": "2026-05-10",
@@ -3994,7 +3987,7 @@
           "price_usd": 2282.59574628,
           "sma_50": 2246.35105941,
           "sma_200": null,
-          "rsi_14": 48.284
+          "rsi_14": 48.283
         },
         {
           "date": "2026-05-16",
@@ -4008,7 +4001,7 @@
           "price_usd": 2180.08911009,
           "sma_50": 2253.40883834,
           "sma_200": null,
-          "rsi_14": 38.93
+          "rsi_14": 38.929
         },
         {
           "date": "2026-05-18",
@@ -4036,7 +4029,7 @@
           "price_usd": 2127.46893168,
           "sma_50": 2261.40353166,
           "sma_200": null,
-          "rsi_14": 36.291
+          "rsi_14": 36.29
         },
         {
           "date": "2026-05-22",
@@ -4078,7 +4071,7 @@
           "price_usd": 2072.4292266,
           "sma_50": 2263.03469128,
           "sma_200": null,
-          "rsi_14": 35.927
+          "rsi_14": 35.926
         },
         {
           "date": "2026-05-28",
@@ -4469,7 +4462,7 @@
           "date": "2026-07-22",
           "price_usd": 1928.65589567,
           "sma_50": 1731.35313376,
-          "sma_200": 2171.78881986,
+          "sma_200": null,
           "rsi_14": 64.538
         },
         {
@@ -5374,14 +5367,16 @@
           "sma_50": 2151.50951963,
           "sma_200": 2106.46999231,
           "rsi_14": 27.929
+        },
+        {
+          "date": "2026-11-29",
+          "price_usd": 1646.1342538,
+          "sma_50": 2134.71810653,
+          "sma_200": 2103.32192697,
+          "rsi_14": 27.185
         }
       ],
       "risk_history": [
-        {
-          "date": "2026-07-22",
-          "score": 45,
-          "level": "Moderate"
-        },
         {
           "date": "2026-07-23",
           "score": 45,
@@ -6026,41 +6021,46 @@
           "date": "2026-11-28",
           "score": 60,
           "level": "High"
+        },
+        {
+          "date": "2026-11-29",
+          "score": 60,
+          "level": "High"
         }
       ],
       "buying_opportunity": {
-        "score": 74,
-        "label": "Attractive",
+        "score": 63,
+        "label": "Potential Accumulation",
         "factors": [
           {
             "name": "Price vs SMA200",
             "points": 18,
             "max": 25,
-            "detail": "+21.7% below the 200-day average (negative means above)."
+            "detail": "+21.0% below the 200-day average (negative means above)."
           },
           {
             "name": "Selling exhaustion (RSI)",
             "points": 16,
             "max": 20,
-            "detail": "RSI 27.9; oversold can remain oversold."
+            "detail": "RSI 27.2; oversold can remain oversold."
           },
           {
             "name": "Recovery confirmation",
             "points": 18,
             "max": 25,
-            "detail": "MACD histogram +4.4940; improving: yes; above SMA50: no."
+            "detail": "MACD histogram +6.2742; improving: yes; above SMA50: no."
           },
           {
             "name": "Completed 7-day trend",
-            "points": 15,
+            "points": 4,
             "max": 20,
-            "detail": "+2.6% across seven completed daily intervals."
+            "detail": "-2.2% across seven completed daily intervals."
           },
           {
             "name": "Volatility",
             "points": 7,
             "max": 10,
-            "detail": "65.0% annualized 30-day volatility."
+            "detail": "63.8% annualized 30-day volatility."
           }
         ],
         "confirmation_cap_applied": false,
@@ -6072,29 +6072,29 @@
         "reasons": [
           "Price is not above both moving averages.",
           "MACD histogram is positive and improving.",
-          "RSI is 27.9; an oversold reading alone is not a buy signal.",
-          "Annualized 30-day volatility is 65.0%.",
-          "Latest completed daily volume is 0.91\u00d7 its previous 20-observation average."
+          "RSI is 27.2; an oversold reading alone is not a buy signal.",
+          "Annualized 30-day volatility is 63.8%.",
+          "Latest completed daily volume is 0.55\u00d7 its previous 20-observation average."
         ],
         "note": "Market-only indicator. It does not account for holdings, entry price, taxes or time horizon."
       }
     },
     {
       "symbol": "AVAX",
-      "price_usd": 6.42,
-      "price_eur": 5.86,
-      "change_since_last_observation_pct": -2.8271065949712515,
+      "price_usd": 6.4,
+      "price_eur": 5.87,
+      "change_since_last_observation_pct": -1.0010091882063032,
       "change_label": "Since last completed daily observation (not 24h change)",
-      "rsi_14": 33.22754661755165,
-      "sma_50": 8.473730240133277,
-      "sma_200": 7.909879844404673,
+      "rsi_14": 31.502346181002935,
+      "sma_50": 8.396443651962622,
+      "sma_200": 7.89303673645279,
       "macd": {
-        "line": -0.5662268446856942,
-        "signal": -0.5694166065000124,
-        "histogram": 0.0031897618143181816,
-        "previous_histogram": -0.013954886583487869
+        "line": -0.557050014266026,
+        "signal": -0.566943288058096,
+        "histogram": 0.009893273792070056,
+        "previous_histogram": 0.00318976181627062
       },
-      "volatility_30d_annualized_pct": 82.18641803117265,
+      "volatility_30d_annualized_pct": 77.98203043812937,
       "risk": {
         "score": 65,
         "level": "High",
@@ -6106,17 +6106,10 @@
           "30-day annualized volatility \u226565% (+10)"
         ]
       },
-      "volume_last_observation_usd": 127283271.69205782,
-      "volume_previous_20_average_usd": 211352452.66928133,
-      "last_completed_observation_date_utc": "2026-11-28",
+      "volume_last_observation_usd": 86986552.96723895,
+      "volume_previous_20_average_usd": 213213443.5817347,
+      "last_completed_observation_date_utc": "2026-11-29",
       "history": [
-        {
-          "date": "2026-01-04",
-          "price_usd": 13.96365411,
-          "sma_50": null,
-          "sma_200": null,
-          "rsi_14": null
-        },
         {
           "date": "2026-01-05",
           "price_usd": 14.29349109,
@@ -6213,910 +6206,910 @@
           "price_usd": 13.75008489,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 47.506
+          "rsi_14": null
         },
         {
           "date": "2026-01-19",
           "price_usd": 12.74857643,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 37.946
+          "rsi_14": 34.404
         },
         {
           "date": "2026-01-20",
           "price_usd": 12.74068582,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 37.881
+          "rsi_14": 34.345
         },
         {
           "date": "2026-01-21",
           "price_usd": 12.13312577,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 33.19
+          "rsi_14": 30.074
         },
         {
           "date": "2026-01-22",
           "price_usd": 12.46984276,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 37.788
+          "rsi_14": 34.905
         },
         {
           "date": "2026-01-23",
           "price_usd": 12.25280026,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 36.065
+          "rsi_14": 33.308
         },
         {
           "date": "2026-01-24",
           "price_usd": 12.17899187,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 35.473
+          "rsi_14": 32.759
         },
         {
           "date": "2026-01-25",
           "price_usd": 12.16361064,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 35.343
+          "rsi_14": 32.638
         },
         {
           "date": "2026-01-26",
           "price_usd": 11.52695612,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 30.371
+          "rsi_14": 28.032
         },
         {
           "date": "2026-01-27",
           "price_usd": 11.76132447,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 34.049
+          "rsi_14": 31.845
         },
         {
           "date": "2026-01-28",
           "price_usd": 12.1949987,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 40.33
+          "rsi_14": 38.354
         },
         {
           "date": "2026-01-29",
           "price_usd": 12.12782928,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 39.699
+          "rsi_14": 37.752
         },
         {
           "date": "2026-01-30",
           "price_usd": 11.07711405,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 31.422
+          "rsi_14": 29.864
         },
         {
           "date": "2026-01-31",
           "price_usd": 10.89790253,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 30.263
+          "rsi_14": 28.761
         },
         {
           "date": "2026-02-01",
           "price_usd": 10.15766955,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 25.998
+          "rsi_14": 24.7
         },
         {
           "date": "2026-02-02",
           "price_usd": 9.97183581,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 25.043
+          "rsi_14": 23.792
         },
         {
           "date": "2026-02-03",
           "price_usd": 10.18205706,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 28.252
+          "rsi_14": 27.059
         },
         {
           "date": "2026-02-04",
           "price_usd": 9.93931677,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 26.824
+          "rsi_14": 25.689
         },
         {
           "date": "2026-02-05",
           "price_usd": 9.74808045,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 25.721
+          "rsi_14": 24.632
         },
         {
           "date": "2026-02-06",
           "price_usd": 8.32771315,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 19.356
+          "rsi_14": 18.529
         },
         {
           "date": "2026-02-07",
           "price_usd": 9.26962088,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 31.468
+          "rsi_14": 30.777
         },
         {
           "date": "2026-02-08",
           "price_usd": 9.2610955,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 31.422
+          "rsi_14": 30.732
         },
         {
           "date": "2026-02-09",
           "price_usd": 9.16916312,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 30.897
+          "rsi_14": 30.218
         },
         {
           "date": "2026-02-10",
           "price_usd": 9.05788712,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 30.239
+          "rsi_14": 29.574
         },
         {
           "date": "2026-02-11",
           "price_usd": 8.74943162,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 28.432
+          "rsi_14": 27.805
         },
         {
           "date": "2026-02-12",
           "price_usd": 8.70187217,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 28.152
+          "rsi_14": 27.531
         },
         {
           "date": "2026-02-13",
           "price_usd": 8.97233986,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 32.231
+          "rsi_14": 31.649
         },
         {
           "date": "2026-02-14",
           "price_usd": 9.22107522,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 35.839
+          "rsi_14": 35.29
         },
         {
           "date": "2026-02-15",
           "price_usd": 9.67257904,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 41.886
+          "rsi_14": 41.393
         },
         {
           "date": "2026-02-16",
           "price_usd": 9.35007379,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 39.055
+          "rsi_14": 38.593
         },
         {
           "date": "2026-02-17",
           "price_usd": 9.33950857,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 38.962
+          "rsi_14": 38.501
         },
         {
           "date": "2026-02-18",
           "price_usd": 9.24051471,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 38.048
+          "rsi_14": 37.598
         },
         {
           "date": "2026-02-19",
           "price_usd": 8.93869477,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 35.329
+          "rsi_14": 34.909
         },
         {
           "date": "2026-02-20",
           "price_usd": 8.97475153,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 35.918
+          "rsi_14": 35.503
         },
         {
           "date": "2026-02-21",
           "price_usd": 9.22247721,
           "sma_50": null,
           "sma_200": null,
-          "rsi_14": 39.965
+          "rsi_14": 39.579
         },
         {
           "date": "2026-02-22",
           "price_usd": 9.2075683,
-          "sma_50": 11.43405472,
+          "sma_50": null,
           "sma_200": null,
-          "rsi_14": 39.803
+          "rsi_14": 39.417
         },
         {
           "date": "2026-02-23",
           "price_usd": 8.53889989,
           "sma_50": 11.32555963,
           "sma_200": null,
-          "rsi_14": 33.254
+          "rsi_14": 32.929
         },
         {
           "date": "2026-02-24",
           "price_usd": 8.45400036,
           "sma_50": 11.20876982,
           "sma_200": null,
-          "rsi_14": 32.522
+          "rsi_14": 32.204
         },
         {
           "date": "2026-02-25",
           "price_usd": 8.37382084,
           "sma_50": 11.08696424,
           "sma_200": null,
-          "rsi_14": 31.811
+          "rsi_14": 31.499
         },
         {
           "date": "2026-02-26",
           "price_usd": 9.54071613,
           "sma_50": 10.9862021,
           "sma_200": null,
-          "rsi_14": 49.227
+          "rsi_14": 49.001
         },
         {
           "date": "2026-02-27",
           "price_usd": 9.35384534,
           "sma_50": 10.89099115,
           "sma_200": null,
-          "rsi_14": 47.15
+          "rsi_14": 46.933
         },
         {
           "date": "2026-02-28",
           "price_usd": 9.0127639,
           "sma_50": 10.79360649,
           "sma_200": null,
-          "rsi_14": 43.539
+          "rsi_14": 43.338
         },
         {
           "date": "2026-03-01",
           "price_usd": 9.22901109,
           "sma_50": 10.70204758,
           "sma_200": null,
-          "rsi_14": 46.345
+          "rsi_14": 46.154
         },
         {
           "date": "2026-03-02",
           "price_usd": 9.07935429,
           "sma_50": 10.60769154,
           "sma_200": null,
-          "rsi_14": 44.69
+          "rsi_14": 44.505
         },
         {
           "date": "2026-03-03",
           "price_usd": 9.21286027,
           "sma_50": 10.51739872,
           "sma_200": null,
-          "rsi_14": 46.524
+          "rsi_14": 46.347
         },
         {
           "date": "2026-03-04",
           "price_usd": 9.23604196,
           "sma_50": 10.43186982,
           "sma_200": null,
-          "rsi_14": 46.854
+          "rsi_14": 46.677
         },
         {
           "date": "2026-03-05",
           "price_usd": 9.53270697,
           "sma_50": 10.32668588,
           "sma_200": null,
-          "rsi_14": 51.016
+          "rsi_14": 50.854
         },
         {
           "date": "2026-03-06",
           "price_usd": 9.44659673,
           "sma_50": 10.22306693,
           "sma_200": null,
-          "rsi_14": 49.797
+          "rsi_14": 49.638
         },
         {
           "date": "2026-03-07",
           "price_usd": 9.07800038,
           "sma_50": 10.12797273,
           "sma_200": null,
-          "rsi_14": 44.856
+          "rsi_14": 44.713
         },
         {
           "date": "2026-03-08",
           "price_usd": 9.01990992,
           "sma_50": 10.03615396,
           "sma_200": null,
-          "rsi_14": 44.114
+          "rsi_14": 43.972
         },
         {
           "date": "2026-03-09",
           "price_usd": 8.92018349,
           "sma_50": 9.93955593,
           "sma_200": null,
-          "rsi_14": 42.803
+          "rsi_14": 42.666
         },
         {
           "date": "2026-03-10",
           "price_usd": 9.30557701,
           "sma_50": 9.87069594,
           "sma_200": null,
-          "rsi_14": 49.096
+          "rsi_14": 48.975
         },
         {
           "date": "2026-03-11",
           "price_usd": 9.58078461,
           "sma_50": 9.80749792,
           "sma_200": null,
-          "rsi_14": 53.067
+          "rsi_14": 52.956
         },
         {
           "date": "2026-03-12",
           "price_usd": 9.55422567,
           "sma_50": 9.75591991,
           "sma_200": null,
-          "rsi_14": 52.641
+          "rsi_14": 52.53
         },
         {
           "date": "2026-03-13",
           "price_usd": 9.72565177,
           "sma_50": 9.70103609,
           "sma_200": null,
-          "rsi_14": 55.148
+          "rsi_14": 55.044
         },
         {
           "date": "2026-03-14",
           "price_usd": 9.74375799,
           "sma_50": 9.65085525,
           "sma_200": null,
-          "rsi_14": 55.416
+          "rsi_14": 55.313
         },
         {
           "date": "2026-03-15",
           "price_usd": 9.80891132,
           "sma_50": 9.60345364,
           "sma_200": null,
-          "rsi_14": 56.427
+          "rsi_14": 56.326
         },
         {
           "date": "2026-03-16",
           "price_usd": 10.04984177,
           "sma_50": 9.56117826,
           "sma_200": null,
-          "rsi_14": 60.035
+          "rsi_14": 59.943
         },
         {
           "date": "2026-03-17",
           "price_usd": 10.50009082,
           "sma_50": 9.54064095,
           "sma_200": null,
-          "rsi_14": 65.744
+          "rsi_14": 65.666
         },
         {
           "date": "2026-03-18",
           "price_usd": 10.2583361,
           "sma_50": 9.51058119,
           "sma_200": null,
-          "rsi_14": 60.728
+          "rsi_14": 60.655
         },
         {
           "date": "2026-03-19",
           "price_usd": 9.71768384,
           "sma_50": 9.46103489,
           "sma_200": null,
-          "rsi_14": 51.301
+          "rsi_14": 51.239
         },
         {
           "date": "2026-03-20",
           "price_usd": 9.54300721,
           "sma_50": 9.40933845,
           "sma_200": null,
-          "rsi_14": 48.672
+          "rsi_14": 48.613
         },
         {
           "date": "2026-03-21",
           "price_usd": 9.57848935,
           "sma_50": 9.37936596,
           "sma_200": null,
-          "rsi_14": 49.241
+          "rsi_14": 49.183
         },
         {
           "date": "2026-03-22",
           "price_usd": 9.19625064,
           "sma_50": 9.34533292,
           "sma_200": null,
-          "rsi_14": 43.63
+          "rsi_14": 43.578
         },
         {
           "date": "2026-03-23",
           "price_usd": 9.11746351,
           "sma_50": 9.3245288,
           "sma_200": null,
-          "rsi_14": 42.554
+          "rsi_14": 42.503
         },
         {
           "date": "2026-03-24",
           "price_usd": 9.61553212,
           "sma_50": 9.31740272,
           "sma_200": null,
-          "rsi_14": 50.815
+          "rsi_14": 50.771
         },
         {
           "date": "2026-03-25",
           "price_usd": 9.70118482,
           "sma_50": 9.30778528,
           "sma_200": null,
-          "rsi_14": 52.091
+          "rsi_14": 52.049
         },
         {
           "date": "2026-03-26",
           "price_usd": 9.75268521,
           "sma_50": 9.30405265,
           "sma_200": null,
-          "rsi_14": 52.882
+          "rsi_14": 52.841
         },
         {
           "date": "2026-03-27",
           "price_usd": 9.14725527,
           "sma_50": 9.29203614,
           "sma_200": null,
-          "rsi_14": 43.735
+          "rsi_14": 43.7
         },
         {
           "date": "2026-03-28",
           "price_usd": 8.7792534,
           "sma_50": 9.30106695,
           "sma_200": null,
-          "rsi_14": 39.287
+          "rsi_14": 39.256
         },
         {
           "date": "2026-03-29",
           "price_usd": 8.75596821,
           "sma_50": 9.29079389,
           "sma_200": null,
-          "rsi_14": 39.016
+          "rsi_14": 38.985
         },
         {
           "date": "2026-03-30",
           "price_usd": 8.59791372,
           "sma_50": 9.27753026,
           "sma_200": null,
-          "rsi_14": 37.147
+          "rsi_14": 37.118
         },
         {
           "date": "2026-03-31",
           "price_usd": 8.80153176,
           "sma_50": 9.27017763,
           "sma_200": null,
-          "rsi_14": 41.064
+          "rsi_14": 41.037
         },
         {
           "date": "2026-04-01",
           "price_usd": 8.90073912,
           "sma_50": 9.26703467,
           "sma_200": null,
-          "rsi_14": 42.93
+          "rsi_14": 42.904
         },
         {
           "date": "2026-04-02",
           "price_usd": 9.12899595,
           "sma_50": 9.27462596,
           "sma_200": null,
-          "rsi_14": 47.082
+          "rsi_14": 47.057
         },
         {
           "date": "2026-04-03",
           "price_usd": 8.7535101,
           "sma_50": 9.27565872,
           "sma_200": null,
-          "rsi_14": 41.707
+          "rsi_14": 41.685
         },
         {
           "date": "2026-04-04",
           "price_usd": 8.91213619,
           "sma_50": 9.27445464,
           "sma_200": null,
-          "rsi_14": 44.585
+          "rsi_14": 44.564
         },
         {
           "date": "2026-04-05",
           "price_usd": 8.99217023,
           "sma_50": 9.26987654,
           "sma_200": null,
-          "rsi_14": 46.033
+          "rsi_14": 46.013
         },
         {
           "date": "2026-04-06",
           "price_usd": 9.15211997,
           "sma_50": 9.25946736,
           "sma_200": null,
-          "rsi_14": 48.906
+          "rsi_14": 48.887
         },
         {
           "date": "2026-04-07",
           "price_usd": 8.89205836,
           "sma_50": 9.25030705,
           "sma_200": null,
-          "rsi_14": 44.736
+          "rsi_14": 44.718
         },
         {
           "date": "2026-04-08",
           "price_usd": 9.45853254,
           "sma_50": 9.25268753,
           "sma_200": null,
-          "rsi_14": 53.948
+          "rsi_14": 53.933
         },
         {
           "date": "2026-04-09",
           "price_usd": 9.04639971,
           "sma_50": 9.24880523,
           "sma_200": null,
-          "rsi_14": 47.716
+          "rsi_14": 47.703
         },
         {
           "date": "2026-04-10",
           "price_usd": 9.38290853,
           "sma_50": 9.25768951,
           "sma_200": null,
-          "rsi_14": 52.537
+          "rsi_14": 52.525
         },
         {
           "date": "2026-04-11",
           "price_usd": 9.39559988,
           "sma_50": 9.26610648,
           "sma_200": null,
-          "rsi_14": 52.714
+          "rsi_14": 52.702
         },
         {
           "date": "2026-04-12",
           "price_usd": 9.37560078,
           "sma_50": 9.26916895,
           "sma_200": null,
-          "rsi_14": 52.382
+          "rsi_14": 52.371
         },
         {
           "date": "2026-04-13",
           "price_usd": 9.03133888,
           "sma_50": 9.26564436,
           "sma_200": null,
-          "rsi_14": 46.911
+          "rsi_14": 46.9
         },
         {
           "date": "2026-04-14",
           "price_usd": 9.6927981,
           "sma_50": 9.28872232,
           "sma_200": null,
-          "rsi_14": 56.346
+          "rsi_14": 56.337
         },
         {
           "date": "2026-04-15",
           "price_usd": 9.31528326,
           "sma_50": 9.30594798,
           "sma_200": null,
-          "rsi_14": 50.797
+          "rsi_14": 50.789
         },
         {
           "date": "2026-04-16",
           "price_usd": 9.44265181,
           "sma_50": 9.3273246,
           "sma_200": null,
-          "rsi_14": 52.497
+          "rsi_14": 52.489
         },
         {
           "date": "2026-04-17",
           "price_usd": 9.73060314,
           "sma_50": 9.33112234,
           "sma_200": null,
-          "rsi_14": 56.182
+          "rsi_14": 56.175
         },
         {
           "date": "2026-04-18",
           "price_usd": 9.73681129,
           "sma_50": 9.33878166,
           "sma_200": null,
-          "rsi_14": 56.261
+          "rsi_14": 56.254
         },
         {
           "date": "2026-04-19",
           "price_usd": 9.33521517,
           "sma_50": 9.34523069,
           "sma_200": null,
-          "rsi_14": 49.998
+          "rsi_14": 49.992
         },
         {
           "date": "2026-04-20",
           "price_usd": 9.00647293,
           "sma_50": 9.34077992,
           "sma_200": null,
-          "rsi_14": 45.53
+          "rsi_14": 45.525
         },
         {
           "date": "2026-04-21",
           "price_usd": 9.27872275,
           "sma_50": 9.34476729,
           "sma_200": null,
-          "rsi_14": 49.551
+          "rsi_14": 49.546
         },
         {
           "date": "2026-04-22",
           "price_usd": 9.38832017,
           "sma_50": 9.34827649,
           "sma_200": null,
-          "rsi_14": 51.115
+          "rsi_14": 51.11
         },
         {
           "date": "2026-04-23",
           "price_usd": 9.34065541,
           "sma_50": 9.35036876,
           "sma_200": null,
-          "rsi_14": 50.384
+          "rsi_14": 50.379
         },
         {
           "date": "2026-04-24",
           "price_usd": 9.38383416,
           "sma_50": 9.3473913,
           "sma_200": null,
-          "rsi_14": 51.067
+          "rsi_14": 51.062
         },
         {
           "date": "2026-04-25",
           "price_usd": 9.39646456,
           "sma_50": 9.34638866,
           "sma_200": null,
-          "rsi_14": 51.278
+          "rsi_14": 51.274
         },
         {
           "date": "2026-04-26",
           "price_usd": 9.36439377,
           "sma_50": 9.35211653,
           "sma_200": null,
-          "rsi_14": 50.68
+          "rsi_14": 50.675
         },
         {
           "date": "2026-04-27",
           "price_usd": 9.46401466,
           "sma_50": 9.36099862,
           "sma_200": null,
-          "rsi_14": 52.534
+          "rsi_14": 52.529
         },
         {
           "date": "2026-04-28",
           "price_usd": 9.26631492,
           "sma_50": 9.36792125,
           "sma_200": null,
-          "rsi_14": 48.627
+          "rsi_14": 48.623
         },
         {
           "date": "2026-04-29",
           "price_usd": 9.17274411,
           "sma_50": 9.36526459,
           "sma_200": null,
-          "rsi_14": 46.851
+          "rsi_14": 46.847
         },
         {
           "date": "2026-04-30",
           "price_usd": 9.11942908,
           "sma_50": 9.35603748,
           "sma_200": null,
-          "rsi_14": 45.825
+          "rsi_14": 45.821
         },
         {
           "date": "2026-05-01",
           "price_usd": 9.08991405,
           "sma_50": 9.34675125,
           "sma_200": null,
-          "rsi_14": 45.234
+          "rsi_14": 45.23
         },
         {
           "date": "2026-05-02",
           "price_usd": 9.0861717,
           "sma_50": 9.33396165,
           "sma_200": null,
-          "rsi_14": 45.154
+          "rsi_14": 45.15
         },
         {
           "date": "2026-05-03",
           "price_usd": 9.18177181,
           "sma_50": 9.32272192,
           "sma_200": null,
-          "rsi_14": 47.684
+          "rsi_14": 47.681
         },
         {
           "date": "2026-05-04",
           "price_usd": 9.07749969,
           "sma_50": 9.30809369,
           "sma_200": null,
-          "rsi_14": 45.233
+          "rsi_14": 45.23
         },
         {
           "date": "2026-05-05",
           "price_usd": 9.17327275,
           "sma_50": 9.29056231,
           "sma_200": null,
-          "rsi_14": 47.883
+          "rsi_14": 47.88
         },
         {
           "date": "2026-05-06",
           "price_usd": 9.40415092,
           "sma_50": 9.26864351,
           "sma_200": null,
-          "rsi_14": 53.699
+          "rsi_14": 53.696
         },
         {
           "date": "2026-05-07",
           "price_usd": 9.61208372,
           "sma_50": 9.25571846,
           "sma_200": null,
-          "rsi_14": 58.221
+          "rsi_14": 58.218
         },
         {
           "date": "2026-05-08",
           "price_usd": 9.50211086,
           "sma_50": 9.25140701,
           "sma_200": null,
-          "rsi_14": 55.153
+          "rsi_14": 55.151
         },
         {
           "date": "2026-05-09",
           "price_usd": 9.9078733,
           "sma_50": 9.25870433,
           "sma_200": null,
-          "rsi_14": 62.918
+          "rsi_14": 62.916
         },
         {
           "date": "2026-05-10",
           "price_usd": 9.96418235,
           "sma_50": 9.26641819,
           "sma_200": null,
-          "rsi_14": 63.853
+          "rsi_14": 63.851
         },
         {
           "date": "2026-05-11",
           "price_usd": 10.22774243,
           "sma_50": 9.28704802,
           "sma_200": null,
-          "rsi_14": 67.93
+          "rsi_14": 67.928
         },
         {
           "date": "2026-05-12",
           "price_usd": 10.12376483,
           "sma_50": 9.30717405,
           "sma_200": null,
-          "rsi_14": 64.824
+          "rsi_14": 64.822
         },
         {
           "date": "2026-05-13",
           "price_usd": 9.83333396,
           "sma_50": 9.31153009,
           "sma_200": null,
-          "rsi_14": 56.985
+          "rsi_14": 56.983
         },
         {
           "date": "2026-05-14",
           "price_usd": 9.75098127,
           "sma_50": 9.31252601,
           "sma_200": null,
-          "rsi_14": 54.955
+          "rsi_14": 54.954
         },
         {
           "date": "2026-05-15",
           "price_usd": 9.89762076,
           "sma_50": 9.31542473,
           "sma_200": null,
-          "rsi_14": 57.835
+          "rsi_14": 57.834
         },
         {
           "date": "2026-05-16",
           "price_usd": 9.53503002,
           "sma_50": 9.32318022,
           "sma_200": null,
-          "rsi_14": 49.422
+          "rsi_14": 49.421
         },
         {
           "date": "2026-05-17",
           "price_usd": 9.29048977,
           "sma_50": 9.33340495,
           "sma_200": null,
-          "rsi_14": 44.7
+          "rsi_14": 44.699
         },
         {
           "date": "2026-05-18",
           "price_usd": 9.19230827,
           "sma_50": 9.34213175,
           "sma_200": null,
-          "rsi_14": 42.926
+          "rsi_14": 42.925
         },
         {
           "date": "2026-05-19",
           "price_usd": 9.23780362,
           "sma_50": 9.35492955,
           "sma_200": null,
-          "rsi_14": 44.034
+          "rsi_14": 44.033
         },
         {
           "date": "2026-05-20",
           "price_usd": 9.09749221,
           "sma_50": 9.36084876,
           "sma_200": null,
-          "rsi_14": 41.367
+          "rsi_14": 41.366
         },
         {
           "date": "2026-05-21",
           "price_usd": 9.28725891,
           "sma_50": 9.36857915,
           "sma_200": null,
-          "rsi_14": 46.121
+          "rsi_14": 46.12
         },
         {
           "date": "2026-05-22",
           "price_usd": 9.44040006,
           "sma_50": 9.37480723,
           "sma_200": null,
-          "rsi_14": 49.667
+          "rsi_14": 49.666
         },
         {
           "date": "2026-05-23",
           "price_usd": 9.1452163,
           "sma_50": 9.38264136,
           "sma_200": null,
-          "rsi_14": 43.697
+          "rsi_14": 43.696
         },
         {
           "date": "2026-05-24",
           "price_usd": 9.38553876,
           "sma_50": 9.39210941,
           "sma_200": null,
-          "rsi_14": 49.065
+          "rsi_14": 49.064
         },
         {
           "date": "2026-05-25",
           "price_usd": 9.20326342,
           "sma_50": 9.39633127,
           "sma_200": null,
-          "rsi_14": 45.52
+          "rsi_14": 45.519
         },
         {
           "date": "2026-05-26",
           "price_usd": 9.30028019,
           "sma_50": 9.39929448,
           "sma_200": null,
-          "rsi_14": 47.687
+          "rsi_14": 47.686
         },
         {
           "date": "2026-05-27",
           "price_usd": 9.13238348,
           "sma_50": 9.40410098,
           "sma_200": null,
-          "rsi_14": 44.396
+          "rsi_14": 44.395
         },
         {
           "date": "2026-05-28",
@@ -7130,7 +7123,7 @@
           "price_usd": 8.91977837,
           "sma_50": 9.39303436,
           "sma_200": null,
-          "rsi_14": 40.437
+          "rsi_14": 40.436
         },
         {
           "date": "2026-05-30",
@@ -7144,7 +7137,7 @@
           "price_usd": 8.94514922,
           "sma_50": 9.37276807,
           "sma_200": null,
-          "rsi_14": 42.119
+          "rsi_14": 42.118
         },
         {
           "date": "2026-06-01",
@@ -7179,14 +7172,14 @@
           "price_usd": 7.69849207,
           "sma_50": 9.2717786,
           "sma_200": null,
-          "rsi_14": 24.515
+          "rsi_14": 24.514
         },
         {
           "date": "2026-06-06",
           "price_usd": 6.72092285,
           "sma_50": 9.211585,
           "sma_200": null,
-          "rsi_14": 17.619
+          "rsi_14": 17.618
         },
         {
           "date": "2026-06-07",
@@ -7263,7 +7256,7 @@
           "price_usd": 6.87199128,
           "sma_50": 8.6255698,
           "sma_200": null,
-          "rsi_14": 32.759
+          "rsi_14": 32.758
         },
         {
           "date": "2026-06-18",
@@ -7305,7 +7298,7 @@
           "price_usd": 6.2298374,
           "sma_50": 8.28173486,
           "sma_200": null,
-          "rsi_14": 32.687
+          "rsi_14": 32.686
         },
         {
           "date": "2026-06-24",
@@ -7487,7 +7480,7 @@
           "price_usd": 6.56765811,
           "sma_50": 6.81445337,
           "sma_200": null,
-          "rsi_14": 46.36
+          "rsi_14": 46.359
         },
         {
           "date": "2026-07-20",
@@ -7507,7 +7500,7 @@
           "date": "2026-07-22",
           "price_usd": 6.56415972,
           "sma_50": 6.66960747,
-          "sma_200": 9.18294992,
+          "sma_200": null,
           "rsi_14": 46.897
         },
         {
@@ -8412,14 +8405,16 @@
           "sma_50": 8.47373024,
           "sma_200": 7.90987984,
           "rsi_14": 33.228
+        },
+        {
+          "date": "2026-11-29",
+          "price_usd": 6.46471236,
+          "sma_50": 8.39644365,
+          "sma_200": 7.89303674,
+          "rsi_14": 31.502
         }
       ],
       "risk_history": [
-        {
-          "date": "2026-07-22",
-          "score": 65,
-          "level": "High"
-        },
         {
           "date": "2026-07-23",
           "score": 65,
@@ -9064,41 +9059,46 @@
           "date": "2026-11-28",
           "score": 65,
           "level": "High"
+        },
+        {
+          "date": "2026-11-29",
+          "score": 65,
+          "level": "High"
         }
       ],
       "buying_opportunity": {
-        "score": 70,
-        "label": "Attractive",
+        "score": 64,
+        "label": "Potential Accumulation",
         "factors": [
           {
             "name": "Price vs SMA200",
             "points": 18,
             "max": 25,
-            "detail": "+18.8% below the 200-day average (negative means above)."
+            "detail": "+18.9% below the 200-day average (negative means above)."
           },
           {
             "name": "Selling exhaustion (RSI)",
             "points": 16,
             "max": 20,
-            "detail": "RSI 33.2; oversold can remain oversold."
+            "detail": "RSI 31.5; oversold can remain oversold."
           },
           {
             "name": "Recovery confirmation",
             "points": 18,
             "max": 25,
-            "detail": "MACD histogram +0.0032; improving: yes; above SMA50: no."
+            "detail": "MACD histogram +0.0099; improving: yes; above SMA50: no."
           },
           {
             "name": "Completed 7-day trend",
-            "points": 15,
+            "points": 9,
             "max": 20,
-            "detail": "+1.5% across seven completed daily intervals."
+            "detail": "-1.7% across seven completed daily intervals."
           },
           {
             "name": "Volatility",
             "points": 3,
             "max": 10,
-            "detail": "82.2% annualized 30-day volatility."
+            "detail": "78.0% annualized 30-day volatility."
           }
         ],
         "confirmation_cap_applied": false,
@@ -9110,15 +9110,15 @@
         "reasons": [
           "Price is not above both moving averages.",
           "MACD histogram is positive and improving.",
-          "RSI is 33.2; an oversold reading alone is not a buy signal.",
-          "Annualized 30-day volatility is 82.2%.",
-          "Latest completed daily volume is 0.60\u00d7 its previous 20-observation average."
+          "RSI is 31.5; an oversold reading alone is not a buy signal.",
+          "Annualized 30-day volatility is 78.0%.",
+          "Latest completed daily volume is 0.41\u00d7 its previous 20-observation average."
         ],
         "note": "Market-only indicator. It does not account for holdings, entry price, taxes or time horizon."
       }
     }
   ],
-  "analysis": "# Market Overview\n\nAs of the last completed daily observation on November 28, 2026, the cryptocurrency market for BTC, ETH, and AVAX shows generally bearish conditions with high risk scores of 60\u201365 for all three. Prices for these assets remain significantly below both their 50-day and 200-day moving averages, indicating subdued momentum. Each asset\u2019s 14-day RSI is in or near the oversold territory (BTC: 26.9, ETH: 27.9, AVAX: 33.2), which can hint at selling exhaustion but does not confirm a recovery yet. The MACD histograms are positive and improving across the board; however, prices have yet to reclaim the 50-day averages, suggesting any upside remains tentative.\n\n# ETH and AVAX\n\nETH stands at $1,648.89 (1,505.83 EUR), showing a small daily decline of about -0.74%. AVAX is trading at $6.42 (5.86 EUR), down approximately -2.83% from the previous day. Both have similar high-risk profiles (score 60 for ETH, 65 for AVAX), largely due to price levels below key moving averages, their low RSI readings, and elevated volatility\u2014especially AVAX with an 82.2% annualized 30-day volatility rate.\n\nBoth assets have \u201cAttractive\u201d buying opportunity scores (74 for ETH, 70 for AVAX), reflecting conditions like price deviation below SMA200, improving MACD histograms, and multi-day trend gains. Nonetheless, these scores represent heuristic market conditions independent of personal investment context and do not guarantee returns. The opportunity signal for both remains \u201cHold / Wait,\u201d reflecting incomplete constructive conditions.\n\n# Risk Watch\n\nEach asset carries a high risk score driven by:\n- Price below the 200-day average (+25 points)\n- Price below the 50-day average (+20 points)\n- RSI in extreme oversold zone (+10 points)\n- Elevated 30-day annualized volatility, over 40% for BTC and ETH, and above 80% for AVAX\n\nThese factors convey elevated position risk\u2014meaning holding or buying positions now involves heightened potential price swings and further downside risk. Position risk is separate and can conflict with the independent \"buying_opportunity\" score, which highlights market timing conditions rather than risk exposure.\n\n# What to Monitor\n\n- **Price relative to moving averages:** Recovery requires sustained moves back above the 50-day and 200-day SMAs.\n- **MACD histogram trends:** Positive and improving histograms are encouraging but need confirmation through price gains.\n- **RSI levels:** Watch if RSI moves out of oversold zones, signaling possible end to selling pressure.\n- **Volume dynamics:** Current volumes are below their 20-day averages (BTC ~0.87\u00d7, ETH ~0.91\u00d7, AVAX ~0.60\u00d7), indicating limited buying activity.\n- **Volatility:** High annualized volatility, especially for AVAX, suggests wider price swings that could amplify risk.\n\nIn summary, while there are attractive market conditions visible in potential oversold exhaustion and improving momentum indicators, the prevailing high risk levels and weak trend confirmation recommend caution. These observations reflect market-only signals and do not account for individual investment circumstances or horizons.",
+  "analysis": "# Market Overview\n\nAs of the latest completed observation on 2026-11-29, the cryptocurrency market shows cautious conditions for BTC, ETH, and AVAX. All three assets are trading below their 50-day and 200-day simple moving averages, indicating a bearish trend. Short-term momentum indicators such as MACD histograms are positive and improving slightly, but prices remain well beneath key averages. Relative Strength Index (RSI) readings are in the oversold range (below 35), suggesting potential selling exhaustion; however, oversold conditions alone do not confirm a recovery and prices can remain low for extended periods. Trading volumes for the most recent day are significantly reduced compared to their 20-day averages, reflecting subdued market activity.\n\n# ETH and AVAX\n\n- **Ethereum (ETH)** is priced at approximately $1,662 (around \u20ac1,523), down about 2.2% over the past seven days. Its RSI is 27.2, confirming oversold territory. The MACD histogram is modestly positive (+6.27), signaling some momentum improvement but still below the 50-day average.\n  \n- **Avalanche (AVAX)** trades near $6.40 (\u20ac5.87), down 1.7% in the last week. Its RSI of 31.5 also points to oversold status, with a small positive MACD histogram value (+0.0099), again below its 50-day moving average.\n\nBoth ETH and AVAX have buying opportunity scores indicating \"Potential Accumulation\" based on factors like price relative to 200-day averages and improving MACD histograms. This reflects current market conditions favorable for accumulation by some, but these scores do not guarantee positive returns and should not be interpreted as personalized investment advice.\n\n# Risk Watch\n\nAll three assets carry a **High risk score (60 for BTC and ETH; 65 for AVAX)**. This score results from several objective factors:\n\n- Price trading below both the 50-day and 200-day moving averages (which adds +45 points combined).\n- RSI well into the extreme (oversold) zone (+10 points).\n- Elevated annualized 30-day volatility, which exceeds 40% for BTC and 60% for ETH and AVAX (+5 to +10 points).\n\nHigh risk levels indicate the potential for significant price swings and downside that could impact positions. Risk here specifically refers to the likelihood of negative price moves, which can coexist with identified buying opportunities or oversold conditions.\n\n# What to Monitor\n\n- **Price vs Moving Averages:** Continued trading below both short- and long-term averages suggests bearish trend persistence.\n- **Momentum Indicators:** Watch MACD histograms for sustained and larger positive values as a sign of confirmed momentum recovery.\n- **RSI Levels:** While oversold levels point to selling exhaustion, they should be combined with other signals before interpreting as recovery.\n- **Volume Trends:** Low relative volume can signal weak participation; increases could precede stronger price moves.\n- **Volatility:** Continued elevated volatility can increase risk in positions and impact timing decisions.\n\n---\n\n**Summary:** The data points to markets in a tentative phase with oversold RSI and modest improving momentum but no confirmed recovery. High risk due to high volatility and price levels below key averages warrants cautious observation rather than immediate action. Independent buying opportunity scores reflect market conditions suitable for potential accumulation but are distinct from the inherent risks present.",
   "buying_opportunity_methodology": "Independent 0\u2013100 heuristic: discount to SMA200 (25), RSI selling exhaustion (20), MACD/SMA50 recovery confirmation (25), seven-completed-day trend (20), annualized 30-day volatility (10). Without positive MACD or improving MACD, score capped at 69. Bands: 0\u201324 Unattractive; 25\u201349 Wait; 50\u201369 Potential Accumulation; 70\u201384 Attractive; 85\u2013100 Strong Opportunity. Unvalidated, not a forecast or trade instruction.",
   "opportunity_methodology": "Rule-based, market-only signal. Constructive conditions: price above both SMAs, positive MACD histogram, improving MACD histogram, RSI 40\u201368, volatility below 65%, and latest completed volume at least its previous 20-day average. Buy Opportunity requires at least 5/6 and risk below 40; Accumulate Cautiously requires at least 4/6, improving MACD and risk below 60. Downside warnings depend on high risk, price below both SMAs and negative MACD. Missing volume cannot qualify for Buy Opportunity. Signals are not trading instructions.",
   "risk_methodology": "Heuristic score 0\u2013100: below SMA200 +25; below SMA50 +20; SMA50 below SMA200 +15; negative MACD histogram +15; RSI <35 or >75 +10; annualized 30d volatility \u226540% +5, \u226565% +10, \u2265100% +15. Low <25, Moderate 25\u201349, High 50\u201374, Extreme \u226575. Not a probability or a prediction.",
