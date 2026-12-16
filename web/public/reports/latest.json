@@ -1,13 +1,13 @@
 {
   "schema_version": 5,
-  "generated_at_utc": "2026-12-16T02:17:33+00:00",
+  "generated_at_utc": "2026-12-16T17:11:23+00:00",
   "source": "CoinGecko Demo API, aggregated market data",
   "markets": [
     {
       "symbol": "BTC",
-      "price_usd": 44556.0,
-      "price_eur": 41452.0,
-      "change_since_last_observation_pct": -2.525246113942614,
+      "price_usd": 42894.0,
+      "price_eur": 40180.0,
+      "change_since_last_observation_pct": -6.1611883205730855,
       "change_label": "Since last completed daily observation (not 24h change)",
       "rsi_14": 29.516092202099017,
       "sma_50": 63668.00519960848,
@@ -2999,7 +2999,7 @@
             "name": "Price vs SMA200",
             "points": 25,
             "max": 25,
-            "detail": "+36.0% below the 200-day average (negative means above)."
+            "detail": "+38.3% below the 200-day average (negative means above)."
           },
           {
             "name": "Selling exhaustion (RSI)",
@@ -3044,9 +3044,9 @@
     },
     {
       "symbol": "ETH",
-      "price_usd": 1385.37,
-      "price_eur": 1288.87,
-      "change_since_last_observation_pct": 0.12636023604681856,
+      "price_usd": 1314.44,
+      "price_eur": 1231.25,
+      "change_since_last_observation_pct": -5.000041181294968,
       "change_label": "Since last completed daily observation (not 24h change)",
       "rsi_14": 30.979145103852076,
       "sma_50": 1837.7837731819936,
@@ -6038,7 +6038,7 @@
             "name": "Price vs SMA200",
             "points": 25,
             "max": 25,
-            "detail": "+32.5% below the 200-day average (negative means above)."
+            "detail": "+36.0% below the 200-day average (negative means above)."
           },
           {
             "name": "Selling exhaustion (RSI)",
@@ -6083,9 +6083,9 @@
     },
     {
       "symbol": "AVAX",
-      "price_usd": 5.55,
-      "price_eur": 5.16,
-      "change_since_last_observation_pct": -0.1721838495080008,
+      "price_usd": 5.49,
+      "price_eur": 5.14,
+      "change_since_last_observation_pct": -1.2514034835673593,
       "change_label": "Since last completed daily observation (not 24h change)",
       "rsi_14": 33.432884177476026,
       "sma_50": 7.148358211071328,
@@ -9077,7 +9077,7 @@
             "name": "Price vs SMA200",
             "points": 25,
             "max": 25,
-            "detail": "+27.1% below the 200-day average (negative means above)."
+            "detail": "+27.9% below the 200-day average (negative means above)."
           },
           {
             "name": "Selling exhaustion (RSI)",
@@ -9121,7 +9121,7 @@
       }
     }
   ],
-  "analysis": "# Market Overview\n\nAs of the last completed daily observation on December 15, 2026, Bitcoin (BTC), Ethereum (ETH), and Avalanche (AVAX) all traded well below their key moving averages, reflecting a broadly bearish stance. BTC is priced at $44,556 (41,452 EUR), ETH at $1,385 (1,288 EUR), and AVAX at $5.55 (5.16 EUR). Each asset shows low relative strength index (RSI) values near or below 33, signaling oversold conditions but not necessarily a confirmed recovery. Their 30-day annualized volatilities remain elevated\u2014BTC at 83.7%, ETH at 74.7%, and AVAX at 67.2%\u2014indicating significant price fluctuations and market uncertainty.\n\nThe Moving Average Convergence Divergence (MACD) histograms are mildly positive for all three, suggesting some short-term improving momentum. However, none are trading above their 50-day simple moving averages (SMA), and the MACD improvements are modest, lacking confirmation of a solid rebound.\n\n# ETH and AVAX\n\nETH and AVAX share similar bearish technical profiles and risk metrics. Both assets are more than 27% below their 200-day and 50-day SMAs, with ETH 32.5% and AVAX 27.1% below the 200-day average. Their RSI readings near 31 and 33 respectively indicate selling exhaustion but do not alone justify a buy signal. Additionally, MACD histograms, while positive, show no recent improvement, and volumes remain below their 20-day averages (64% of average for ETH; 71% for AVAX), reflecting reduced trading activity.\n\nThe opportunity scores, indicating \"Potential Accumulation\" for both ETH (56/100) and AVAX (61/100), suggest market conditions where accumulation might be possible, but these scores are heuristic and independent from risk or personal investment strategy.\n\n# Risk Watch\n\nAll three assets carry an \"Extreme\" risk rating, each scoring 80 points with a bearish trend. The primary drivers of this elevated risk include:\n\n- Prices well below 200-day and 50-day SMAs, signaling sustained downtrends.\n- The 50-day SMA remains below the 200-day SMA, pointing to longer-term weakness.\n- RSI levels entrenched in the oversold zone (below 35), which could persist.\n- Significant 30-day annualized volatilities above 65%, contributing to heightened uncertainty.\n\nThis risk score reflects potential for increased price swings and downside risk, and should be considered separately from the independent accumulation opportunity scores. A high opportunity score does not negate the possibility of high position risk.\n\n# What to Monitor\n\n- **Price vs Moving Averages:** Watch for BTC, ETH, and AVAX to close sustainably above their 50-day and ideally 200-day SMAs to signal more robust recovery.\n- **MACD and Momentum:** Improvement and continuing positive MACD histograms can indicate building momentum, but look for reinforcement beyond marginal gains.\n- **RSI Trends:** While currently oversold, observe if RSI rises consistently above 40-50 levels to confirm selling exhaustion is transitioning to renewed demand.\n- **Volume Activity:** Rising volume back toward or above 20-day averages would support a more reliable recovery signal.\n- **Volatility Changes:** Sustained high volatility underscores potential risks; a decrease could signal more stable conditions.\n\n---\n\n**Note:** All indications above derive solely from recent market data snapshots and technical calculations without factoring in individual holdings, entry prices, time horizons, or taxation considerations. The opportunity scores represent heuristic conditions based on price and technical indicators\u2014they are not personalized financial advice or risk guarantees. Always differentiate potential oversold bounces from confirmed recoveries before making investment decisions.",
+  "analysis": "# Market overview\n\nAs of the latest completed daily observation on December 15, 2026, BTC, ETH, and AVAX prices have all declined since their previous daily closes. Bitcoin (BTC) stands at approximately $42,894 (40,180 EUR), down over 6%, while Ethereum (ETH) and Avalanche (AVAX) have dropped about 5% and 1.25% respectively. All three assets are trading significantly below their 50-day and 200-day moving averages, indicating a broadly bearish trend. The MACD histograms are slightly positive but show limited improvement, suggesting tentative attempts at stabilization rather than confirmed recoveries. Volume levels have decreased sharply, to around 0.6\u20130.7 times their 20-day averages, signaling reduced trading activity.\n\n# ETH and AVAX\n\nEthereum is priced near $1,314 (1,231 EUR), and Avalanche at $5.49 (5.14 EUR), both staying below their short- and long-term moving averages by significant margins\u2014for ETH about 36% below the 200-day average, and AVAX nearly 28% below. Their 14-day RSI readings (ETH: ~31, AVAX: ~33) show oversold conditions, which can sometimes precede price rebounds but do not guarantee one. The positive but non-improving MACD histograms indicate that any recovery momentum is at an early and uncertain stage. Both assets exhibit high volatility, with 30-day annualized volatility exceeding 67%, amplifying price risk. Market signals for ETH and AVAX alike are \"Hold / Wait,\" reflecting low agreement among positive conditions and caution about further downside.\n\n# Risk watch\n\nEach cryptocurrency carries an **extreme** risk rating with a score of 80, shaped by several factors: current prices are notably below both moving averages, the 50-day average remains below the 200-day average (a bearish sign), RSI values indicate oversold extremes, and volatility levels exceed 65% annualized. These elements collectively flag elevated position risk, implying high potential price swings and losses. It is important to understand that this risk score reflects market conditions and historic patterns, and that the independent buying opportunity scores, which range from moderate to high (BTC 66, AVAX 61, ETH 56), focus on conditions that might favor accumulation but do **not** override the substantial risks or constitute personalized investment advice.\n\n# What to monitor\n\n- **Price vs. moving averages:** Watch whether prices climb above both the 50-day and 200-day SMAs, which would signal improved market breadth.  \n- **MACD histogram momentum:** Positive and improving histogram readings may help confirm recovery signals beyond just oversold conditions.  \n- **RSI levels:** Persistent RSI readings below 30 suggest oversold conditions which can either extend or lead to short-term rebounds.  \n- **Trading volume:** Increases toward or above recent averages would support stronger price moves; current volumes remain subdued.  \n- **Volatility:** High annualized volatility underpins risk; changes here can affect the expected price range and risk tolerance.\n\nIn summary, this market snapshot reveals persistent bearish momentum with technical oversold signals that might hint at potential accumulation phases. However, the high risk environment and mixed momentum indicators encourage a cautious stance focused on monitoring key technical signs before anticipating a confirmed recovery.",
   "buying_opportunity_methodology": "Independent 0\u2013100 heuristic: discount to SMA200 (25), RSI selling exhaustion (20), MACD/SMA50 recovery confirmation (25), seven-completed-day trend (20), annualized 30-day volatility (10). Without positive MACD or improving MACD, score capped at 69. Bands: 0\u201324 Unattractive; 25\u201349 Wait; 50\u201369 Potential Accumulation; 70\u201384 Attractive; 85\u2013100 Strong Opportunity. Unvalidated, not a forecast or trade instruction.",
   "opportunity_methodology": "Rule-based, market-only signal. Constructive conditions: price above both SMAs, positive MACD histogram, improving MACD histogram, RSI 40\u201368, volatility below 65%, and latest completed volume at least its previous 20-day average. Buy Opportunity requires at least 5/6 and risk below 40; Accumulate Cautiously requires at least 4/6, improving MACD and risk below 60. Downside warnings depend on high risk, price below both SMAs and negative MACD. Missing volume cannot qualify for Buy Opportunity. Signals are not trading instructions.",
   "risk_methodology": "Heuristic score 0\u2013100: below SMA200 +25; below SMA50 +20; SMA50 below SMA200 +15; negative MACD histogram +15; RSI <35 or >75 +10; annualized 30d volatility \u226540% +5, \u226565% +10, \u2265100% +15. Low <25, Moderate 25\u201349, High 50\u201374, Extreme \u226575. Not a probability or a prediction.",
