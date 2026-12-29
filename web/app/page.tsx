@@ -2,6 +2,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import MarketCharts from './market-charts';
 import RiskTrends from './risk-trends';
+import MarketNews from './market-news';
+import type { NewsReport } from './market-news';
 import { PortfolioProvider, CoinHolding } from './portfolio';
 import type { Market as PortfolioMarket } from './portfolio-math';
 
@@ -21,7 +23,7 @@ type Market = PortfolioMarket & {
   last_completed_observation_date_utc?: string;
 };
 type Report = {
-  schema_version?: number; analysis_status?: 'available' | 'unavailable'; generated_at_utc: string; source: string;
+  news?: NewsReport; schema_version?: number; analysis_status?: 'available' | 'unavailable'; generated_at_utc: string; source: string;
   markets: Market[]; analysis: string; disclaimer: string; risk_methodology?: string; opportunity_methodology?: string; buying_opportunity_methodology?: string;
 };
 
@@ -71,11 +73,12 @@ export default function Home() {
   const report = loadReport();
   return <main className="shell">
     <header className="top">
-      <div><div className="eyebrow">DAILY MARKET MONITOR · V2.5</div><h1>Crypto Market Intelligence</h1><p className="sub">BTC, ETH and AVAX · Independent market analysis · No trading account connection</p></div>
+      <div><div className="eyebrow">DAILY MARKET MONITOR · V2.6</div><h1>Crypto Market Intelligence</h1><p className="sub">BTC, ETH and AVAX · Independent market analysis · No trading account connection</p></div>
       <div className="stamp">{report ? `Updated ${new Date(report.generated_at_utc).toLocaleString('en-GB', { timeZone: 'Europe/Ljubljana', dateStyle: 'medium', timeStyle: 'short' })} (Slovenia)` : 'Awaiting first report'}</div>
     </header>
     {!report ? <section className="panel"><h2>No report yet</h2><p>The dashboard will populate after the first successful GitHub Actions run.</p></section> : <>
       {(report.schema_version ?? 0) < 2 && <section className="panel notice">Enhanced risk and EUR data will appear after the next successful daily report.</section>}
+      <MarketNews news={report.news} />
       <PortfolioProvider markets={report.markets.map(m => ({symbol: m.symbol, price_eur: m.price_eur, eur_reference_prices: m.eur_reference_prices}))}>
       <section className="grid">
         {report.markets.map(m => <article className="coin" key={m.symbol}>

@@ -63,3 +63,26 @@
 .coin-holding strong{font-size:23px;letter-spacing:-.4px;overflow-wrap:anywhere}.coin-holding span{font-size:12px;color:#a8bbdc}
 .analysis .analysis-unavailable{border:1px solid #91653c;color:#ffdc9d;background:#4a3522;padding:10px 13px;border-radius:8px}
 @media(max-width:480px){.portfolio-performance{grid-template-columns:1fr}.portfolio-inputs{grid-template-columns:1fr}.portfolio{padding:16px}}
+
+/* V2.6: independent daily news research */
+.market-news{margin:0 0 20px}
+.news-heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:15px}
+.news-heading h2{font-size:21px;margin:0}
+.news-heading>time,.news-meta{font-size:12px;color:#aab9d4}
+.news-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.news-story{display:flex;flex-direction:column;min-width:0;background:#101a30;border:1px solid #344763;border-radius:11px;padding:15px;overflow-wrap:anywhere}
+.news-story h3{font-size:16px;line-height:1.45;margin:9px 0}
+.news-story h3 a{color:#e6eeff;text-decoration:none}
+.news-story h3 a:hover{text-decoration:underline;color:#a9d2ff}
+.news-story h3 a:focus-visible{outline:2px solid #90c4ff;outline-offset:3px}
+.news-story h3 a span{color:#91b8e4;font-size:13px}
+.news-story p{font-size:13px;line-height:1.55;margin:0 0 12px}
+.news-impact{border-top:1px solid #344763;padding-top:12px;margin-top:auto}
+.news-impact>div{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:8px}
+.news-impact p{margin:0;color:#c9d6ec;font-size:12px}
+.news-tone{font-size:11px;font-weight:700;border-radius:6px;padding:5px 7px;background:#263650;color:#dbe6fa}
+.news-tone--bullish{background:#164d3c;color:#90f2c5}
+.news-tone--bearish{background:#5b2834;color:#ffb4bd}
+.news-assets{font-size:11px;color:#b9c9e6;font-weight:700}
+.market-news .news-note,.market-news .news-status{font-size:12px;margin:12px 0 0;color:#a6b6d2}
+@media(max-width:760px){.news-grid{grid-template-columns:1fr}}
