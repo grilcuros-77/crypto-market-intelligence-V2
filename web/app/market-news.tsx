@@ -31,7 +31,7 @@ export default function MarketNews({ news }: { news?: NewsReport }) {
     </div>
     {!news ? <p>News will appear after the next daily report.</p> :
       news.status === 'unavailable' ? <p className="news-status">News research is temporarily unavailable. The technical report is updated independently.</p> :
-      !stories.length ? <p className="news-status">No suitable source-linked stories from today or yesterday (UTC) were found for this update.</p> :
+      !stories.length ? <p className="news-status">No suitable source-linked stories from the last seven UTC calendar days were found for this update.</p> :
       <>
         <div className="news-grid">
           {stories.map(story => <article className="news-story" key={story.url}>
@@ -46,6 +46,6 @@ export default function MarketNews({ news }: { news?: NewsReport }) {
         </div>
         {stories.length < 3 && <p className="news-status">Only {stories.length} suitable source-linked {stories.length === 1 ? 'story' : 'stories'} found for this update.</p>}
       </>}
-    <p className="news-note">AI-selected news from web search, published today or yesterday (UTC). Potential impact is an interpretation, not a forecast and does not change technical risk or opportunity scores.</p>
+    <p className="news-note">AI-selected news from web search, prioritizing the last 48 hours, with a seven-UTC-calendar-day fallback. Potential impact is an interpretation, not a forecast and does not change technical risk or opportunity scores.</p>
   </section>;
 }

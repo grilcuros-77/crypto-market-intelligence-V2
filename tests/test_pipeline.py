@@ -84,7 +84,7 @@ class NewsTests(unittest.TestCase):
     def story(self, n=1, **overrides):
         return dict(headline=f'Story {n}', source='Test News', published_date='2026-12-29',
                     url=f'https://news.example.com/article/{n}', summary='A factual summary.',
-                    impact='neutral', impact_reason='The effect is uncertain.', assets=['ETH'], **{}) | overrides
+                    impact='neutral', impact_reason='The effect is uncertain.', assets=['ETH']) | overrides
 
     def response(self, stories, urls):
         return {'status': 'completed', 'output': [
@@ -94,13 +94,20 @@ class NewsTests(unittest.TestCase):
 
     def test_source_links_dates_duplicates_and_maximum(self):
         valid = [self.story(n) for n in range(1, 5)]
-        candidates = [self.story(20), self.story(21, published_date='2026-12-27'),
+        candidates = [self.story(20), self.story(21, published_date='2026-12-22'),
                       self.story(22, published_date='2026-12-30'),
                       self.story(23, url='javascript:alert(1)'), self.story(24, impact='buy'),
                       valid[0], valid[0], *valid[1:]]
         urls = [s['url'] for s in candidates if s != candidates[0]]
         stories = daily.parse_market_news(self.response(candidates, urls), self.now)
         self.assertEqual([s['headline'] for s in stories], ['Story 1', 'Story 2', 'Story 3'])
+
+    def test_tracking_query_normalization_and_recent_fallback(self):
+        story = self.story(published_date='2026-12-24')
+        url = story['url'] + '?utm_source=chatgpt.com'
+        result = daily.parse_market_news(self.response([story], [url]), self.now)
+        self.assertEqual(len(result), 1)
+        self.assertEqual(result[0]['url'], url)
 
     def test_rejects_unsourced_and_requires_search(self):
         self.assertEqual(daily.parse_market_news(self.response([self.story()], []), self.now), [])

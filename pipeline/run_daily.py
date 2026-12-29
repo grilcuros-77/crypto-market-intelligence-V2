@@ -5,7 +5,7 @@ import os
 import time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import urlsplit, urlunsplit
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 import requests
 
@@ -395,7 +395,8 @@ def news_url_key(value):
             return None
         if '.' not in parts.hostname or parts.hostname.endswith(('.local', '.internal')):
             return None
-        return urlunsplit(('https', parts.netloc.lower(), parts.path.rstrip('/') or '/', parts.query, ''))
+        query = urlencode(sorted((k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True) if not k.lower().startswith('utm_')))
+        return urlunsplit(('https', parts.netloc.lower(), parts.path.rstrip('/') or '/', query, ''))
     except ValueError:
         return None
 
@@ -433,7 +434,7 @@ def parse_market_news(data, now):
         try:
             key = news_url_key(story['url'])
             published = date.fromisoformat(story['published_date'])
-            if key not in sources or key in seen_urls or not now.date() - timedelta(days=1) <= published <= now.date():
+            if key not in sources or key in seen_urls or not now.date() - timedelta(days=6) <= published <= now.date():
                 continue
             fields = {'headline': 180, 'source': 100, 'summary': 420, 'impact_reason': 300}
             cleaned = {}
@@ -459,6 +460,7 @@ def parse_market_news(data, now):
                 break
         except (KeyError, TypeError, ValueError):
             continue
+    print(f'News validation: {len(candidates)} candidates, {len(sources)} search URLs, {len(stories)} accepted.', flush=True)
     return stories
 
 
@@ -471,7 +473,8 @@ def market_news(now):
             raise RuntimeError('Missing API key')
         prompt = (
             f'Current UTC time: {timestamp}. Search the web for up to three distinct, most market-relevant '
-            'developments for BTC, ETH and AVAX published today or yesterday UTC. Cover crypto-specific and '
+            'developments for BTC, ETH and AVAX published within the last seven UTC calendar days. Prioritize material events '
+            'published in the last 48 hours, using older qualifying events only when there are fewer recent stories. Cover crypto-specific and '
             'macro developments, including regulation, ETF flows, protocol developments or material security events. '
             'Prefer official announcements, regulators, reputable financial and established crypto news outlets. '
             'Avoid rumors, promotional posts, price prediction articles and duplicate coverage. '
