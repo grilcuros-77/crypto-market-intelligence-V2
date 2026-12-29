@@ -2,6 +2,7 @@
 import json
 import math
 import os
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -308,27 +309,97 @@ def ai_summary(markets, timestamp):
             'All prices are spot snapshots in USD and EUR, not exchange-specific executable prices.'
         ),
     }
-    response = requests.post('https://api.openai.com/v1/responses',
-                             headers={'Authorization': f'Bearer {key}', 'Content-Type': 'application/json'},
-                             json={'model': os.environ.get('OPENAI_MODEL') or 'gpt-4.1-mini',
-                                   'input': json.dumps(prompt), 'max_output_tokens': 1100}, timeout=60)
-    response.raise_for_status()
-    data = response.json()
-    texts = [content.get('text', '') for item in data.get('output', [])
-             for content in item.get('content', []) if content.get('type') == 'output_text']
-    return '\n'.join(texts).strip() or 'AI commentary was not returned.'
+    payload = {'model': os.environ.get('OPENAI_MODEL') or 'gpt-4.1-mini',
+               'input': json.dumps(prompt), 'max_output_tokens': 1100}
+    delays = (15, 30, 60)
+    for attempt in range(len(delays) + 1):
+        try:
+            response = requests.post('https://api.openai.com/v1/responses',
+                                     headers={'Authorization': f'Bearer {key}', 'Content-Type': 'application/json'},
+                                     json=payload, timeout=(10, 180))
+            response.raise_for_status()
+            data = response.json()
+            texts = [content.get('text', '') for item in data.get('output', [])
+                     for content in item.get('content', []) if content.get('type') == 'output_text']
+            result = '\n'.join(texts).strip()
+            if not result or data.get('status') in ('failed', 'incomplete', 'cancelled'):
+                raise ValueError('OpenAI did not return a complete commentary')
+            return result
+        except (requests.Timeout, requests.ConnectionError, requests.HTTPError) as exc:
+            status = exc.response.status_code if isinstance(exc, requests.HTTPError) and exc.response is not None else None
+            retryable = status is None or status in (408, 429, 500, 502, 503, 504)
+            if status == 429:
+                try:
+                    code = exc.response.json().get('error', {}).get('code')
+                except ValueError:
+                    code = None
+                if code in ('insufficient_quota', 'billing_hard_limit_reached'):
+                    retryable = False
+            if not retryable or attempt == len(delays):
+                raise
+            print(f'OpenAI transient failure (attempt {attempt + 1}); retrying in {delays[attempt]} seconds.', flush=True)
+            time.sleep(delays[attempt])
+
+
+def commentary_or_fallback(markets, timestamp):
+    try:
+        return ai_summary(markets, timestamp), 'available'
+    except (requests.RequestException, ValueError, RuntimeError, TypeError, KeyError) as exc:
+        # Never publish exception bodies, keys or prior commentary as today's analysis.
+        print(f'::warning::AI commentary unavailable ({type(exc).__name__}); publishing fresh technical data.', flush=True)
+        return ('AI commentary is temporarily unavailable for this report. '
+                'The prices, indicators, risk and opportunity scores were calculated independently for this update.',
+                'unavailable')
+
+
+def eur_reference_prices(points, reference_time):
+    """Select the most recent valid observation at/before each lookback target.
+
+    CoinGecko 31-day market_chart returns hourly samples; accept at most
+    two hours of lag. A missing reference must not look like zero return.
+    """
+    refs = {}
+    valid = []
+    for stamp, value in points:
+        if isinstance(stamp, (int, float)) and isinstance(value, (int, float)) and math.isfinite(stamp) and math.isfinite(value) and value > 0:
+            valid.append((stamp / 1000, value))
+    for days in (1, 7, 30):
+        target = reference_time - days * 86400
+        eligible = [(stamp, price) for stamp, price in valid if 0 <= target - stamp <= 7200]
+        if eligible:
+            stamp, price = max(eligible, key=lambda x: x[0])
+            refs[str(days)] = {'price_eur': price, 'observed_at_utc': datetime.fromtimestamp(stamp, timezone.utc).isoformat(timespec='seconds')}
+        else:
+            refs[str(days)] = None
+    return refs
+
+
+def portfolio_reference_data(coin_id, reference_time):
+    try:
+        data = get_json(f'/coins/{coin_id}/market_chart',
+                        {'vs_currency': 'eur', 'days': 31, 'precision': 'full'})
+        return eur_reference_prices(data['prices'], reference_time)
+    except (requests.RequestException, RuntimeError, ValueError, TypeError, KeyError) as exc:
+        print(f'::warning::Historical EUR prices unavailable for {coin_id} ({type(exc).__name__}).')
+        return {str(days): None for days in (1, 7, 30)}
 
 
 def main():
     now = datetime.now(timezone.utc)
     spot = get_json('/simple/price', {'ids': ','.join(COINS), 'vs_currencies': 'usd,eur'})
     markets = [market_snapshot(coin_id, symbol, spot, now.date()) for coin_id, symbol in COINS.items()]
+    # Commentary only receives public technical data, before EUR lookback enrichment.
+    timestamp = now.isoformat(timespec='seconds')
+    analysis, analysis_status = commentary_or_fallback(markets, timestamp)
+    for coin_id, market in zip(COINS, markets):
+        market['eur_reference_prices'] = portfolio_reference_data(coin_id, now.timestamp())
     report = {
-        'schema_version': 5,
+        'schema_version': 6,
+        'analysis_status': analysis_status,
         'generated_at_utc': now.isoformat(timespec='seconds'),
         'source': 'CoinGecko Demo API, aggregated market data',
         'markets': markets,
-        'analysis': ai_summary(markets, now.isoformat(timespec='seconds')),
+        'analysis': analysis,
         'buying_opportunity_methodology': 'Independent 0–100 heuristic: discount to SMA200 (25), RSI selling exhaustion (20), MACD/SMA50 recovery confirmation (25), seven-completed-day trend (20), annualized 30-day volatility (10). Without positive MACD or improving MACD, score capped at 69. Bands: 0–24 Unattractive; 25–49 Wait; 50–69 Potential Accumulation; 70–84 Attractive; 85–100 Strong Opportunity. Unvalidated, not a forecast or trade instruction.',
         'opportunity_methodology': 'Rule-based, market-only signal. Constructive conditions: price above both SMAs, positive MACD histogram, improving MACD histogram, RSI 40–68, volatility below 65%, and latest completed volume at least its previous 20-day average. Buy Opportunity requires at least 5/6 and risk below 40; Accumulate Cautiously requires at least 4/6, improving MACD and risk below 60. Downside warnings depend on high risk, price below both SMAs and negative MACD. Missing volume cannot qualify for Buy Opportunity. Signals are not trading instructions.',
         'risk_methodology': 'Heuristic score 0–100: below SMA200 +25; below SMA50 +20; SMA50 below SMA200 +15; negative MACD histogram +15; RSI <35 or >75 +10; annualized 30d volatility ≥40% +5, ≥65% +10, ≥100% +15. Low <25, Moderate 25–49, High 50–74, Extreme ≥75. Not a probability or a prediction.',

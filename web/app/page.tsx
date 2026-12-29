@@ -2,6 +2,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import MarketCharts from './market-charts';
 import RiskTrends from './risk-trends';
+import { PortfolioProvider, CoinHolding } from './portfolio';
+import type { Market as PortfolioMarket } from './portfolio-math';
 
 type Risk = { score: number; level: string; trend: string; factors: string[] };
 type Macd = { line: number; signal: number; histogram: number; previous_histogram: number | null };
@@ -9,7 +11,7 @@ type HistoryPoint = { date: string; price_usd: number; sma_50: number | null; sm
 type BuyingOpportunity = { score: number | null; label: string; factors: { name: string; points: number; max: number; detail: string }[]; note: string; confirmation_cap_applied?: boolean };
 type Opportunity = { signal: string; agreement: string; reasons: string[]; note?: string };
 type RiskPoint = { date: string; score: number; level: string };
-type Market = {
+type Market = PortfolioMarket & {
   symbol: string; price_usd: number; price_eur?: number; history?: HistoryPoint[];
   change_since_last_observation_pct: number;
   rsi_14: number | null; sma_50: number | null; sma_200: number | null;
@@ -19,7 +21,7 @@ type Market = {
   last_completed_observation_date_utc?: string;
 };
 type Report = {
-  schema_version?: number; generated_at_utc: string; source: string;
+  schema_version?: number; analysis_status?: 'available' | 'unavailable'; generated_at_utc: string; source: string;
   markets: Market[]; analysis: string; disclaimer: string; risk_methodology?: string; opportunity_methodology?: string; buying_opportunity_methodology?: string;
 };
 
@@ -69,16 +71,18 @@ export default function Home() {
   const report = loadReport();
   return <main className="shell">
     <header className="top">
-      <div><div className="eyebrow">DAILY MARKET MONITOR · V2.4</div><h1>Crypto Market Intelligence</h1><p className="sub">BTC, ETH and AVAX · Independent market analysis · No trading account connection</p></div>
+      <div><div className="eyebrow">DAILY MARKET MONITOR · V2.5</div><h1>Crypto Market Intelligence</h1><p className="sub">BTC, ETH and AVAX · Independent market analysis · No trading account connection</p></div>
       <div className="stamp">{report ? `Updated ${new Date(report.generated_at_utc).toLocaleString('en-GB', { timeZone: 'Europe/Ljubljana', dateStyle: 'medium', timeStyle: 'short' })} (Slovenia)` : 'Awaiting first report'}</div>
     </header>
     {!report ? <section className="panel"><h2>No report yet</h2><p>The dashboard will populate after the first successful GitHub Actions run.</p></section> : <>
       {(report.schema_version ?? 0) < 2 && <section className="panel notice">Enhanced risk and EUR data will appear after the next successful daily report.</section>}
+      <PortfolioProvider markets={report.markets.map(m => ({symbol: m.symbol, price_eur: m.price_eur, eur_reference_prices: m.eur_reference_prices}))}>
       <section className="grid">
         {report.markets.map(m => <article className="coin" key={m.symbol}>
           <div className="coinhead"><span>{m.symbol}</span><span className={m.change_since_last_observation_pct >= 0 ? 'positive' : 'negative'}>{pct(m.change_since_last_observation_pct)}</span></div>
           <div className="price">{money(m.price_usd, 'USD')}</div>
           <div className="eur">{m.price_eur != null ? money(m.price_eur, 'EUR') : 'EUR price pending'}</div>
+          <CoinHolding symbol={m.symbol} />
           {m.risk && <div className="riskrow"><span className="riskpill">{m.risk.trend} trend</span><span className="riskpill">Risk: {m.risk.level} ({m.risk.score}/100)</span></div>}
           <div className="dual-assessment">
             {m.opportunity && <div className={`opportunity opportunity--${signalDisplay(m.opportunity.signal).tone}`}>
@@ -106,10 +110,11 @@ export default function Home() {
           {m.risk && <details className="factors"><summary>Why this risk score?</summary>{m.risk.factors.length ? <ul>{m.risk.factors.map((factor, i) => <li key={i}>{factor}</li>)}</ul> : <p>No scoring risk factors triggered.</p>}</details>}
         </article>)}
       </section>
+      </PortfolioProvider>
       <p className="footnote">Percentage change is since the last completed daily observation, not an exact 24-hour change. Spot prices are indicative.</p>
       <RiskTrends markets={report.markets.map(m => ({symbol: m.symbol, history: m.risk_history ?? []}))} />
       <MarketCharts markets={report.markets.map(m => ({ symbol: m.symbol, history: m.history ?? [] }))} />
-      <section className="panel analysis"><div className="eyebrow">AI MARKET BRIEFING</div><Briefing content={report.analysis} /></section>
+      <section className="panel analysis"><div className="eyebrow">AI MARKET BRIEFING</div>{report.analysis_status === 'unavailable' && <p className="analysis-unavailable">AI commentary unavailable · technical report updated</p>}<Briefing content={report.analysis} /></section>
       <section className="panel"><div className="eyebrow">DATA & METHODOLOGY</div><p>Source: {report.source}. Historical charts show completed UTC daily observations, not live candles; moving averages use USD prices. RSI uses Wilder smoothing; MACD uses EMA (12, 26, 9); moving averages use completed daily USD observations. EUR prices are separate CoinGecko spot quotes.</p>{report.risk_methodology && <p><strong>Risk methodology:</strong> {report.risk_methodology}</p>}{report.buying_opportunity_methodology && <p><strong>Buying opportunity methodology:</strong> {report.buying_opportunity_methodology}</p>}{report.opportunity_methodology && <p><strong>Opportunity methodology:</strong> {report.opportunity_methodology}</p>}<p className="disclaimer">{report.disclaimer}</p></section>
     </>}
     <footer>Crypto Market Intelligence · Public read-only dashboard</footer>
