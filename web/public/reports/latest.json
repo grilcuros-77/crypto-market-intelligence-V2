@@ -2,13 +2,13 @@
   "schema_version": 7,
   "news": {
     "status": "available",
-    "checked_at_utc": "2026-12-29T12:35:57+00:00",
+    "checked_at_utc": "2026-12-29T14:58:17+00:00",
     "stories": [
       {
-        "headline": "Bitcoin ETF Inflows Rebound Amid Market Stabilization",
+        "headline": "Bitcoin ETF Inflows Reach $281.7 Million on Christmas Eve",
         "source": "The Motley Fool",
-        "summary": "Bitcoin funds attracted approximately $281.7 million in net inflows on Christmas Eve, signaling renewed investor confidence and contributing to Bitcoin's price stability near $50,000.",
-        "impact_reason": "The significant ETF inflows indicate renewed investor confidence, potentially leading to increased demand and upward price momentum for Bitcoin.",
+        "summary": "On December 24, Bitcoin funds attracted approximately $281.7 million in net inflows, signaling renewed investor confidence in the cryptocurrency market.",
+        "impact_reason": "The substantial inflow into Bitcoin ETFs indicates growing institutional interest, potentially driving up Bitcoin's price.",
         "url": "https://www.fool.com/coverage/stock-market-today/2026/12/27/crypto-market-today-dec-27-bitcoin-holds-near-usd50-000-as-crypto-markets-search-for-direction-ahead-of-2027/?utm_source=openai",
         "published_date": "2026-12-27",
         "impact": "bullish",
@@ -19,14 +19,14 @@
     ]
   },
   "analysis_status": "available",
-  "generated_at_utc": "2026-12-29T12:35:45+00:00",
+  "generated_at_utc": "2026-12-29T14:58:04+00:00",
   "source": "CoinGecko Demo API, aggregated market data",
   "markets": [
     {
       "symbol": "BTC",
-      "price_usd": 48391.0,
-      "price_eur": 45339.0,
-      "change_since_last_observation_pct": -1.719250066451261,
+      "price_usd": 48380.0,
+      "price_eur": 45332.0,
+      "change_since_last_observation_pct": -1.7415907547872922,
       "change_label": "Since last completed daily observation (not 24h change)",
       "rsi_14": 47.53411782315297,
       "sma_50": 55561.96565419222,
@@ -3061,24 +3061,24 @@
       },
       "eur_reference_prices": {
         "1": {
-          "price_eur": 45066.52207168088,
-          "observed_at_utc": "2026-12-28T12:00:00+00:00"
+          "price_eur": 45509.007576138756,
+          "observed_at_utc": "2026-12-28T14:00:00+00:00"
         },
         "7": {
-          "price_eur": 42289.05789974688,
-          "observed_at_utc": "2026-12-22T12:00:00+00:00"
+          "price_eur": 42170.033594793334,
+          "observed_at_utc": "2026-12-22T14:00:00+00:00"
         },
         "30": {
-          "price_eur": 53922.621066345084,
-          "observed_at_utc": "2026-11-29T12:00:00+00:00"
+          "price_eur": 54465.7018845603,
+          "observed_at_utc": "2026-11-29T14:00:00+00:00"
         }
       }
     },
     {
       "symbol": "ETH",
-      "price_usd": 1550.66,
-      "price_eur": 1452.87,
-      "change_since_last_observation_pct": -1.7055427783311816,
+      "price_usd": 1551.88,
+      "price_eur": 1454.08,
+      "change_since_last_observation_pct": -1.628208457583613,
       "change_label": "Since last completed daily observation (not 24h change)",
       "rsi_14": 52.246070251394904,
       "sma_50": 1636.8219035939637,
@@ -6069,7 +6069,7 @@
             "name": "Price vs SMA200",
             "points": 18,
             "max": 25,
-            "detail": "+23.8% below the 200-day average (negative means above)."
+            "detail": "+23.7% below the 200-day average (negative means above)."
           },
           {
             "name": "Selling exhaustion (RSI)",
@@ -6113,24 +6113,24 @@
       },
       "eur_reference_prices": {
         "1": {
-          "price_eur": 1430.9867792179477,
-          "observed_at_utc": "2026-12-28T12:00:00+00:00"
+          "price_eur": 1444.6839770781908,
+          "observed_at_utc": "2026-12-28T14:00:00+00:00"
         },
         "7": {
-          "price_eur": 1371.2081294634534,
-          "observed_at_utc": "2026-12-22T12:00:00+00:00"
+          "price_eur": 1370.379853056706,
+          "observed_at_utc": "2026-12-22T14:00:00+00:00"
         },
         "30": {
-          "price_eur": 1494.8989410205745,
-          "observed_at_utc": "2026-11-29T12:00:00+00:00"
+          "price_eur": 1509.545289498022,
+          "observed_at_utc": "2026-11-29T14:00:00+00:00"
         }
       }
     },
     {
       "symbol": "AVAX",
-      "price_usd": 5.6,
-      "price_eur": 5.24,
-      "change_since_last_observation_pct": -1.815442964300673,
+      "price_usd": 5.58,
+      "price_eur": 5.23,
+      "change_since_last_observation_pct": -2.166102096571021,
       "change_label": "Since last completed daily observation (not 24h change)",
       "rsi_14": 41.36351509141374,
       "sma_50": 6.442258758979156,
@@ -9121,7 +9121,7 @@
             "name": "Price vs SMA200",
             "points": 25,
             "max": 25,
-            "detail": "+25.3% below the 200-day average (negative means above)."
+            "detail": "+25.6% below the 200-day average (negative means above)."
           },
           {
             "name": "Selling exhaustion (RSI)",
@@ -9165,21 +9165,21 @@
       },
       "eur_reference_prices": {
         "1": {
-          "price_eur": 5.195013157322484,
-          "observed_at_utc": "2026-12-28T12:00:00+00:00"
+          "price_eur": 5.227241658729162,
+          "observed_at_utc": "2026-12-28T14:00:00+00:00"
         },
         "7": {
-          "price_eur": 5.295747782186669,
-          "observed_at_utc": "2026-12-22T12:00:00+00:00"
+          "price_eur": 5.239945196251731,
+          "observed_at_utc": "2026-12-22T14:00:00+00:00"
         },
         "30": {
-          "price_eur": 5.78083999537785,
-          "observed_at_utc": "2026-11-29T12:00:00+00:00"
+          "price_eur": 5.892722182723139,
+          "observed_at_utc": "2026-11-29T14:00:00+00:00"
         }
       }
     }
   ],
-  "analysis": "# Market overview\n\nAs of the last completed daily observation on December 28, 2026, major cryptocurrencies Bitcoin (BTC), Ethereum (ETH), and Avalanche (AVAX) are all trading below their 50-day and 200-day moving averages, reflecting a generally bearish market environment. Prices have declined since the previous daily observation, with BTC at $48,391 (\u2248 \u20ac45,339), ETH at $1,551 (\u2248 \u20ac1,453), and AVAX at $5.60 (\u2248 \u20ac5.24).\n\nMomentum indicators such as MACD show positive histograms for all three assets, but these values are not improving and remain below the 50-day averages, suggesting any bounce currently lacks confirmed upward momentum. RSI levels are mid-to-lower ranges (BTC 47.5, ETH 52.2, AVAX 41.4), indicating possible oversold conditions, but these alone do not confirm a recovery is underway.\n\nTrading volumes for all three cryptocurrencies are markedly lower than their recent averages, at roughly 57-69% of the respective 20-day volume averages, implying reduced market participation during this period.\n\n---\n\n# ETH and AVAX\n\nBoth Ethereum and Avalanche show similar bearish risk profiles. ETH trades about 23.8% below its 200-day moving average, while AVAX is roughly 25.3% below its 200-day average. Their 14-day RSI values suggest some selling exhaustion, especially AVAX at 41.4, but these are insufficient signals for a confirmed recovery as momentum indicators are not improving.\n\nShort-term price trends for ETH have slightly improved (+2.4% over seven days), whereas AVAX continues a downward trend (-4.6% over the same period). Both maintain high volatility levels, with ETH at 76.2% and AVAX at 66.2% annualized 30-day volatility, reflecting ongoing price uncertainty.\n\n---\n\n# Risk watch\n\nAll three assets carry a **High risk score of 70**, based on:\n\n- Prices below both 50-day and 200-day moving averages\n- The 50-day average below the 200-day average, reinforcing bearish momentum\n- Elevated volatility (\u226565% annualized 30-day), indicating wide price swings\n\nThe risk rating reflects position risk \u2014 the likelihood of unfavorable price moves from current levels. It is important to recognize that this risk score is separate from the buying opportunity score and focuses exclusively on current price dynamics and volatility; it does not consider individual holdings, cost basis, or investment horizon.\n\n---\n\n# What to monitor\n\n- **Price relative to moving averages:** A move above both 50-day and 200-day averages would be a stronger sign of positive momentum.\n- **MACD histogram changes:** Look for sustained improvement in the MACD histogram values to confirm recovery.\n- **RSI trends:** Watch for RSI moving consistently out of oversold territory as a sign of selling exhaustion turning into buying interest.\n- **Volume activity:** Higher volume accompanying price gains would strengthen confidence in a potential trend change.\n- **Volatility shifts:** Decreasing volatility could indicate stabilization.\n\n---\n\n### Summary\n\nCurrent market conditions for BTC, ETH, and AVAX remain bearish with high volatility and risk. Independent heuristic opportunity signals suggest a \"Hold / Wait\" stance with low confirmation for recovery\u2014any oversold bounce is yet to be confirmed. Position risk and buying opportunity scores can diverge, underscoring the need for caution and continued observation rather than immediate action.",
+  "analysis": "# Market briefing \u2014 December 29, 2026\n\n---\n\n## Market overview\n\nBitcoin (BTC), Ethereum (ETH), and Avalanche (AVAX) have all moved lower since the last completed daily observation on December 28. BTC is trading near $48,380 (\u20ac45,332), ETH at $1,552 (\u20ac1,454), and AVAX at $5.58 (\u20ac5.23), each down roughly 1.6% to 2.2% on the day. \n\nAll three assets are currently trading well below their short- (50-day) and long-term (200-day) moving averages, reflecting bearish conditions. Their 14-day Relative Strength Index (RSI) readings range from 41.4 (AVAX) to 52.2 (ETH), near neutral to mildly oversold territory, which may indicate selling exhaustion but no confirmed recovery.  \n\nMACD histograms for all three coins are positive but not improving, suggesting any near-term momentum is weak or stabilizing rather than decisively turning up.\n\nVolume for these assets is below their typical 20-day average levels, implying lower trading activity recently.\n\n---\n\n## ETH and AVAX\n\nEthereum is marked by a \u201cWait\u201d opportunity label with a 48 score, while Avalanche shows \u201cPotential Accumulation\u201d with a 50 score. These scores reflect independent, heuristic market conditions \u2014 neither personalized advice nor guarantees.\n\n- Both are 23\u201326% below their 200-day moving averages, a factor contributing strongly to their bearish risk scores of 70.  \n- RSI readings hint at selling exhaustion (ETH at 52.2, AVAX at 41.4), but oversold conditions can persist without a confirmed recovery bounce.  \n- MACD histograms confirm positive but non-improving momentum.  \n- Recent 7-day trends show ETH slightly up +2.4% but AVAX down about -4.6%.  \n- Volatility remains elevated: 76.2% annualized for ETH, 66.2% for AVAX \u2014 indicative of considerable price swings.  \n\n---\n\n## Risk watch\n\nAll three cryptocurrencies carry a risk score of 70, classified as **High risk** with a **Bearish trend**. The scoring is based on several factors:\n\n- Prices below both 50- and 200-day moving averages, a negative signal often associated with downtrends.  \n- The 50-day averages are below their 200-day averages, reinforcing bearish momentum.  \n- Annualized 30-day volatilities exceed 65%, indicating increased price fluctuations.  \n\nThis risk score measures position risk\u2014how exposed one might be to adverse price moves\u2014not the independent buying_opportunity score, which gauges market condition potential without factoring in current holdings, entry price, taxes, or investment horizon.\n\n---\n\n## What to monitor\n\n- **Price vs moving averages:** Watch if prices move back above their 50- and 200-day moving averages to see if bearish trends could be weakening.  \n- **MACD histogram changes:** Positive and improving histograms would indicate confirmed upward momentum beyond a possible oversold bounce.  \n- **RSI behavior:** Persistent RSI near or below 40\u201350 does not signal a buy opportunity on its own\u2014oversold levels can last and are not guarantees of recovery.  \n- **Volume trends:** Increasing daily volume toward or above 20-day averages could confirm stronger market interest and support any rebounds.  \n- **Volatility levels:** Sustained high volatility means prices remain potentially unstable; consider risk exposure carefully.  \n\n---\n\n*This briefing is based solely on the provided market data snapshot and technical indicators as of December 28, 2026. It is not personalized financial advice or a prediction of future returns.*",
   "buying_opportunity_methodology": "Independent 0\u2013100 heuristic: discount to SMA200 (25), RSI selling exhaustion (20), MACD/SMA50 recovery confirmation (25), seven-completed-day trend (20), annualized 30-day volatility (10). Without positive MACD or improving MACD, score capped at 69. Bands: 0\u201324 Unattractive; 25\u201349 Wait; 50\u201369 Potential Accumulation; 70\u201384 Attractive; 85\u2013100 Strong Opportunity. Unvalidated, not a forecast or trade instruction.",
   "opportunity_methodology": "Rule-based, market-only signal. Constructive conditions: price above both SMAs, positive MACD histogram, improving MACD histogram, RSI 40\u201368, volatility below 65%, and latest completed volume at least its previous 20-day average. Buy Opportunity requires at least 5/6 and risk below 40; Accumulate Cautiously requires at least 4/6, improving MACD and risk below 60. Downside warnings depend on high risk, price below both SMAs and negative MACD. Missing volume cannot qualify for Buy Opportunity. Signals are not trading instructions.",
   "risk_methodology": "Heuristic score 0\u2013100: below SMA200 +25; below SMA50 +20; SMA50 below SMA200 +15; negative MACD histogram +15; RSI <35 or >75 +10; annualized 30d volatility \u226540% +5, \u226565% +10, \u2265100% +15. Low <25, Moderate 25\u201349, High 50\u201374, Extreme \u226575. Not a probability or a prediction.",
