@@ -2,8 +2,17 @@ name: Daily market report
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'pipeline/**'
+      - '.github/workflows/daily-report.yml'
   schedule:
     - cron: "15 6 * * *"
+
+concurrency:
+  group: daily-market-report-${{ github.ref }}
+  cancel-in-progress: false
 
 permissions:
   contents: write
