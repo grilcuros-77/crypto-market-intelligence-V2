@@ -7,8 +7,11 @@ on:
     paths:
       - 'pipeline/**'
       - '.github/workflows/daily-report.yml'
+      - '.github/daily-report-trigger.txt'
   schedule:
-    - cron: "15 6 * * *"
+    # Backup if the independent 08:05 Europe/Ljubljana trigger misses a day.
+    - cron: "17 9 * * *"
+      timezone: "Europe/Ljubljana"
 
 concurrency:
   group: daily-market-report-${{ github.ref }}
@@ -21,21 +24,57 @@ jobs:
   build-report:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out repository
+      - name: Check out latest main
         uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Check whether daily report is needed
+        id: report_gate
+        env:
+          AUTOMATIC_REFRESH: ${{ github.event_name == 'schedule' || (github.event_name == 'push' && github.event.head_commit.message == 'Trigger daily crypto market report') }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from datetime import datetime
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+
+          generate = True
+          if os.environ.get("AUTOMATIC_REFRESH") == "true":
+              tz = ZoneInfo("Europe/Ljubljana")
+              now = datetime.now(tz)
+              if (now.hour, now.minute) < (8, 5):
+                  print("Automatic refresh skipped before 08:05 local time.")
+                  generate = False
+              else:
+                  try:
+                      report = json.loads(Path("web/public/reports/latest.json").read_text())
+                      generated = datetime.fromisoformat(report["generated_at_utc"].replace("Z", "+00:00"))
+                      if generated.tzinfo is not None and generated.astimezone(tz).date() == now.date():
+                          print("Today's report already exists; skipping API calls and deployment.")
+                          generate = False
+                  except (OSError, ValueError, TypeError, KeyError, AttributeError):
+                      print("No valid current report; refresh needed.")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              print(f"generate={str(generate).lower()}", file=out)
+          PY
       - name: Install dependencies
+        if: steps.report_gate.outputs.generate == 'true'
         run: pip install -r pipeline/requirements.txt
       - name: Generate report
+        if: steps.report_gate.outputs.generate == 'true'
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
         run: python pipeline/run_daily.py
       - name: Commit report files
+        if: steps.report_gate.outputs.generate == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
